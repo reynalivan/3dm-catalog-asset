@@ -44,6 +44,37 @@
       "thumbnail_path": "assets/srmi/characters/acheron.webp"
     },
     {
+      "name": "Aeon ★ Aha",
+      "hash_db": {},
+      "tags": [
+        "Aeon ★ Aha"
+      ],
+      "object_type": "Character",
+      "custom_skins": [],
+      "runtime_targets": [],
+      "metadata": {
+        "rarity": "S-Rank",
+        "path": "Elation",
+        "element": "Quantum",
+        "release_version": "4.7",
+        "thumbnail_provider": "fandom",
+        "thumbnail_file": "Character Aeon ★ Aha Icon.png",
+        "thumbnail_url": "https://static.wikia.nocookie.net/houkai-star-rail/images/0/09/Character_Aeon_%E2%98%85_Aha_Icon.png/revision/latest/",
+        "thumbnail_source_page": "https://honkai-star-rail.fandom.com/wiki/Character/List",
+        "release_date": "2026-11-11",
+        "faction": "Cosmos",
+        "world": "Planarcadia",
+        "signature_light_cone": "Upon the First Echo of \"Aha\"",
+        "thumbnail_asset_path": "assets/srmi/characters/aeonaha.webp",
+        "thumbnail_asset_sha256": "05eb69f7878c49b60caa4862e77f05f185b9546763a1975ead35bc9c38ca2b21",
+        "thumbnail_asset_content_type": "image/webp",
+        "thumbnail_asset_source_url": "https://static.wikia.nocookie.net/houkai-star-rail/images/0/09/Character_Aeon_%E2%98%85_Aha_Icon.png/revision/latest/",
+        "thumbnail_width": 160,
+        "thumbnail_height": 160
+      },
+      "thumbnail_path": "assets/srmi/characters/aeonaha.webp"
+    },
+    {
       "name": "Aglaea",
       "hash_db": {},
       "tags": [
@@ -303,6 +334,37 @@
       },
       "runtime_targets": [],
       "thumbnail_path": "assets/srmi/characters/asta.webp"
+    },
+    {
+      "name": "Astra Yao",
+      "hash_db": {},
+      "tags": [
+        "Astra Yao"
+      ],
+      "object_type": "Character",
+      "custom_skins": [],
+      "runtime_targets": [],
+      "metadata": {
+        "rarity": "S-Rank",
+        "path": "Harmony",
+        "element": "Quantum",
+        "release_version": "4.8",
+        "thumbnail_provider": "fandom",
+        "thumbnail_file": "Character Astra Yao Icon.png",
+        "thumbnail_url": "https://static.wikia.nocookie.net/houkai-star-rail/images/0/09/Character_Astra_Yao_Icon.png/revision/latest/",
+        "thumbnail_source_page": "https://honkai-star-rail.fandom.com/wiki/Character/List",
+        "release_date": "2026-12-23",
+        "faction": "Another World",
+        "world": "Another World",
+        "signature_light_cone": "Shine Bright Like Her",
+        "thumbnail_asset_path": "assets/srmi/characters/astrayao.webp",
+        "thumbnail_asset_sha256": "63a6936c5e97824a5197a4facb2c0034c51679b3098b78427aee19297622ffa5",
+        "thumbnail_asset_content_type": "image/webp",
+        "thumbnail_asset_source_url": "https://static.wikia.nocookie.net/houkai-star-rail/images/0/09/Character_Astra_Yao_Icon.png/revision/latest/",
+        "thumbnail_width": 160,
+        "thumbnail_height": 160
+      },
+      "thumbnail_path": "assets/srmi/characters/astrayao.webp"
     },
     {
       "name": "Aventurine",
@@ -944,6 +1006,37 @@
       },
       "runtime_targets": [],
       "thumbnail_path": "assets/srmi/characters/drratio.webp"
+    },
+    {
+      "name": "Ellen",
+      "hash_db": {},
+      "tags": [
+        "Ellen"
+      ],
+      "object_type": "Character",
+      "custom_skins": [],
+      "runtime_targets": [],
+      "metadata": {
+        "rarity": "S-Rank",
+        "path": "Destruction",
+        "element": "Ice",
+        "release_version": "4.8",
+        "thumbnail_provider": "fandom",
+        "thumbnail_file": "Character Ellen Icon.png",
+        "thumbnail_url": "https://static.wikia.nocookie.net/houkai-star-rail/images/2/26/Character_Ellen_Icon.png/revision/latest/",
+        "thumbnail_source_page": "https://honkai-star-rail.fandom.com/wiki/Character/List",
+        "release_date": "2026-12-23",
+        "faction": "Another World",
+        "world": "Another World",
+        "signature_light_cone": "No Shifts on Rainy Days",
+        "thumbnail_asset_path": "assets/srmi/characters/ellen.webp",
+        "thumbnail_asset_sha256": "417e8458e0c6be967e6ebde7d24cb1d20f8bff4d352f06ea670142d43bd3d4a8",
+        "thumbnail_asset_content_type": "image/webp",
+        "thumbnail_asset_source_url": "https://static.wikia.nocookie.net/houkai-star-rail/images/2/26/Character_Ellen_Icon.png/revision/latest/",
+        "thumbnail_width": 160,
+        "thumbnail_height": 160
+      },
+      "thumbnail_path": "assets/srmi/characters/ellen.webp"
     },
     {
       "name": "Evanescia",
@@ -5032,7 +5125,7 @@
         "path": "Destruction",
         "stats": "HP: 48~1,058 ATK: 21~476 DEF: 12~264",
         "passive_name": "Deflagration",
-        "featured_characters": "Firefly, Sam, Terminus",
+        "featured_characters": "Firefly, Terminus",
         "thumbnail_provider": "fandom",
         "thumbnail_file": "Light Cone Flames Afar.png",
         "thumbnail_url": "https://static.wikia.nocookie.net/houkai-star-rail/images/4/46/Light_Cone_Flames_Afar.png/revision/latest/",
@@ -6347,6 +6440,35 @@
       "thumbnail_path": "assets/srmi/weapons/ninjutsuinscriptiondazzlingevilbreaker.webp"
     },
     {
+      "name": "No Shifts on Rainy Days",
+      "hash_db": {},
+      "tags": [
+        "No Shifts on Rainy Days"
+      ],
+      "object_type": "Weapon",
+      "custom_skins": [],
+      "runtime_targets": [],
+      "metadata": {
+        "equipment_kind": "Light Cone",
+        "rarity": "S-Rank",
+        "path": "Destruction",
+        "stats": "HP: 43~952 ATK: 26~582 DEF: 24~529",
+        "passive_name": "Slack Off",
+        "featured_characters": "Ellen",
+        "thumbnail_provider": "fandom",
+        "thumbnail_file": "Light Cone No Shifts on Rainy Days.png",
+        "thumbnail_url": "https://static.wikia.nocookie.net/houkai-star-rail/images/3/3f/Light_Cone_No_Shifts_on_Rainy_Days.png/revision/latest/",
+        "thumbnail_source_page": "https://honkai-star-rail.fandom.com/wiki/Light_Cone/List",
+        "thumbnail_asset_path": "assets/srmi/weapons/noshiftsonrainydays.webp",
+        "thumbnail_asset_sha256": "ab57072c23140956d87fe38aa505e5e4576c9412b206026bd562fe9f047c69c7",
+        "thumbnail_asset_content_type": "image/webp",
+        "thumbnail_asset_source_url": "https://static.wikia.nocookie.net/houkai-star-rail/images/3/3f/Light_Cone_No_Shifts_on_Rainy_Days.png/revision/latest/",
+        "thumbnail_width": 348,
+        "thumbnail_height": 408
+      },
+      "thumbnail_path": "assets/srmi/weapons/noshiftsonrainydays.webp"
+    },
+    {
       "name": "Nowhere to Run",
       "hash_db": {},
       "tags": [
@@ -7068,6 +7190,35 @@
       "thumbnail_path": "assets/srmi/weapons/seeyouattheend.webp"
     },
     {
+      "name": "See You at the World's End!",
+      "hash_db": {},
+      "tags": [
+        "See You at the World's End!"
+      ],
+      "object_type": "Weapon",
+      "custom_skins": [],
+      "runtime_targets": [],
+      "metadata": {
+        "equipment_kind": "Light Cone",
+        "rarity": "S-Rank",
+        "path": "Elation",
+        "stats": "HP: 38~846 ATK: 21~476 DEF: 18~396",
+        "passive_name": "Conspirator",
+        "featured_characters": "Aeon ★ Aha, Phantasmoon",
+        "thumbnail_provider": "fandom",
+        "thumbnail_file": "Light Cone See You at the World's End!.png",
+        "thumbnail_url": "https://static.wikia.nocookie.net/houkai-star-rail/images/e/e9/Light_Cone_See_You_at_the_World%27s_End%21.png/revision/latest/",
+        "thumbnail_source_page": "https://honkai-star-rail.fandom.com/wiki/Light_Cone/List",
+        "thumbnail_asset_path": "assets/srmi/weapons/seeyouattheworldsend.webp",
+        "thumbnail_asset_sha256": "b68ed8e3aec7b1791eab0a00914489ebf07cda098ace68220d4b7b54dd990b46",
+        "thumbnail_asset_content_type": "image/webp",
+        "thumbnail_asset_source_url": "https://static.wikia.nocookie.net/houkai-star-rail/images/e/e9/Light_Cone_See_You_at_the_World%27s_End%21.png/revision/latest/",
+        "thumbnail_width": 348,
+        "thumbnail_height": 408
+      },
+      "thumbnail_path": "assets/srmi/weapons/seeyouattheworldsend.webp"
+    },
+    {
       "name": "Shadowburn",
       "hash_db": {},
       "tags": [
@@ -7209,6 +7360,35 @@
         "thumbnail_height": 408
       },
       "thumbnail_path": "assets/srmi/weapons/shealreadyshuthereyes.webp"
+    },
+    {
+      "name": "Shine Bright Like Her",
+      "hash_db": {},
+      "tags": [
+        "Shine Bright Like Her"
+      ],
+      "object_type": "Weapon",
+      "custom_skins": [],
+      "runtime_targets": [],
+      "metadata": {
+        "equipment_kind": "Light Cone",
+        "rarity": "S-Rank",
+        "path": "Harmony",
+        "stats": "HP: 43~952 ATK: 26~582 DEF: 24~529",
+        "passive_name": "Chant",
+        "featured_characters": "Astra Yao",
+        "thumbnail_provider": "fandom",
+        "thumbnail_file": "Light Cone Shine Bright Like Her.png",
+        "thumbnail_url": "https://static.wikia.nocookie.net/houkai-star-rail/images/9/91/Light_Cone_Shine_Bright_Like_Her.png/revision/latest/",
+        "thumbnail_source_page": "https://honkai-star-rail.fandom.com/wiki/Light_Cone/List",
+        "thumbnail_asset_path": "assets/srmi/weapons/shinebrightlikeher.webp",
+        "thumbnail_asset_sha256": "7babfd6ce4d6087a4debf222deef837df6e1369bf9809877ec6055d24bdc7180",
+        "thumbnail_asset_content_type": "image/webp",
+        "thumbnail_asset_source_url": "https://static.wikia.nocookie.net/houkai-star-rail/images/9/91/Light_Cone_Shine_Bright_Like_Her.png/revision/latest/",
+        "thumbnail_width": 348,
+        "thumbnail_height": 408
+      },
+      "thumbnail_path": "assets/srmi/weapons/shinebrightlikeher.webp"
     },
     {
       "name": "Sleep Like the Dead",
@@ -8221,6 +8401,35 @@
         "thumbnail_height": 398
       },
       "thumbnail_path": "assets/srmi/weapons/untotomorrowsmorrow.webp"
+    },
+    {
+      "name": "Upon the First Echo of \"Aha\"",
+      "hash_db": {},
+      "tags": [
+        "Upon the First Echo of \"Aha\""
+      ],
+      "object_type": "Weapon",
+      "custom_skins": [],
+      "runtime_targets": [],
+      "metadata": {
+        "equipment_kind": "Light Cone",
+        "rarity": "S-Rank",
+        "path": "Elation",
+        "stats": "HP: 43~952 ATK: 26~582 DEF: 24~529",
+        "passive_name": "Improv Tour",
+        "featured_characters": "Aeon ★ Aha",
+        "thumbnail_provider": "fandom",
+        "thumbnail_file": "Light Cone Upon the First Echo of \"Aha\".png",
+        "thumbnail_url": "https://static.wikia.nocookie.net/houkai-star-rail/images/3/36/Light_Cone_Upon_the_First_Echo_of_%22Aha%22.png/revision/latest/",
+        "thumbnail_source_page": "https://honkai-star-rail.fandom.com/wiki/Light_Cone/List",
+        "thumbnail_asset_path": "assets/srmi/weapons/uponthefirstechoofaha.webp",
+        "thumbnail_asset_sha256": "4af6cd4e06edefbb0638d5730193c90f786e42b027e424fcf11bb7b72c259caa",
+        "thumbnail_asset_content_type": "image/webp",
+        "thumbnail_asset_source_url": "https://static.wikia.nocookie.net/houkai-star-rail/images/3/36/Light_Cone_Upon_the_First_Echo_of_%22Aha%22.png/revision/latest/",
+        "thumbnail_width": 348,
+        "thumbnail_height": 408
+      },
+      "thumbnail_path": "assets/srmi/weapons/uponthefirstechoofaha.webp"
     },
     {
       "name": "Victory In a Blink",

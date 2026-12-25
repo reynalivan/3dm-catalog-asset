@@ -1,0 +1,114 @@
+[
+    {
+        "component_name": "",
+        "root_vs": "653c63ba4a73ca8b",
+        "draw_vb": "5b0dca7c",
+        "position_vb": "3b2689bb",
+        "blend_vb": "47d8c7d1",
+        "texcoord_vb": "1c582627",
+        "ib": "ce43a52e",
+        "object_indexes": [
+            0,
+            26550,
+            64524
+        ],
+        "object_classifications": [
+            "Head",
+            "Body",
+            "Dress"
+        ],
+        "texture_hashes": [
+            [
+                [
+                    "NormalMap",
+                    ".dds",
+                    "0d30e275"
+                ],
+                [
+                    "Diffuse",
+                    ".dds",
+                    "ed839350"
+                ],
+                [
+                    "LightMap",
+                    ".dds",
+                    "9181eefe"
+                ],
+                [
+                    "MetalMap",
+                    ".dds",
+                    "b0e08915"
+                ]
+            ],
+            [
+                [
+                    "NormalMap",
+                    ".dds",
+                    "77069bc6"
+                ],
+                [
+                    "Diffuse",
+                    ".dds",
+                    "d9fc3def"
+                ],
+                [
+                    "LightMap",
+                    ".dds",
+                    "b25b27b3"
+                ],
+                [
+                    "MetalMap",
+                    ".dds",
+                    "b0e08915"
+                ]
+            ],
+            [
+                [
+                    "NormalMap",
+                    ".dds",
+                    "77069bc6"
+                ],
+                [
+                    "Diffuse",
+                    ".dds",
+                    "d9fc3def"
+                ],
+                [
+                    "LightMap",
+                    ".dds",
+                    "b25b27b3"
+                ],
+                [
+                    "MetalMap",
+                    ".dds",
+                    "b0e08915"
+                ]
+            ]
+        ],
+        "first_vs": "336e7cb184bcdb44"
+    },
+    {
+        "component_name": "Face",
+        "draw_vb": "",
+        "position_vb": "",
+        "blend_vb": "",
+        "texcoord_vb": "",
+        "ib": "",
+        "object_indexes": [
+            0
+        ],
+        "object_classifications": [
+            "Head"
+        ],
+        "texture_hashes": [
+            [
+                [
+                    "Diffuse",
+                    ".dds",
+                    "939257ee"
+                ]
+            ]
+        ],
+        "first_vs": "e81202ab08e127e2"
+    }
+]

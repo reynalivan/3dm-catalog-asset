@@ -41,6 +41,9 @@ function isMetadataPath(path, patterns) {
   const lowered = path.toLowerCase();
   return patterns.some((pattern) => {
     const normalized = pattern.toLowerCase();
+    if (normalized === '**/hash.json') {
+      return lowered.endsWith('/hash.json');
+    }
     if (normalized === 'playercharacterdata/**/hash.json') {
       return lowered.includes('playercharacterdata/') && lowered.endsWith('/hash.json');
     }
@@ -48,6 +51,17 @@ function isMetadataPath(path, patterns) {
     if (normalized === '**/textureusage.json') return lowered.endsWith('/textureusage.json');
     return false;
   });
+}
+
+function inferAssetCategory(path) {
+  const firstSegment = path.replaceAll('\\', '/').toLowerCase().split('/')[0] ?? '';
+  if (firstSegment === 'playercharacterdata') return 'character';
+  if (firstSegment === 'weapondata') return 'weapon';
+  if (firstSegment === 'skilldata' || firstSegment === 'skillobjdata') return 'skill';
+  if (firstSegment === 'enemydata') return 'enemy';
+  if (firstSegment === 'npcdata') return 'npc';
+  if (firstSegment === 'miscellaneousdata') return 'misc';
+  return 'other';
 }
 
 async function fetchJson(url) {
@@ -192,6 +206,7 @@ function candidateV2Snapshot(candidates, sources) {
     const entry = entries.get(key) ?? {
       game: candidate.game,
       canonical_id: mapping.canonical_id,
+      asset_category: candidate.asset_category ?? inferAssetCategory(candidate.path),
       runtime_targets: [],
     };
     entry.runtime_targets.push(...runtime_targets);
@@ -253,10 +268,52 @@ async function mapWithConcurrency(values, concurrency, operation) {
   return results;
 }
 
+async function loadCachedMetadataIndex() {
+  const index = new Map();
+  const currentPath = join(snapshotRoot, 'current.json');
+  if (!(await exists(currentPath))) return index;
+  try {
+    const current = await readJson(currentPath);
+    if (typeof current?.generation_id !== 'string' || !current.generation_id) return index;
+    const generationDir = join(snapshotGenerationsRoot, current.generation_id);
+    const inventoryPath = join(generationDir, 'inventory.json');
+    if (!(await exists(inventoryPath))) return index;
+    const inventory = await readJson(inventoryPath);
+    for (const [game, source] of Object.entries(inventory ?? {})) {
+      if (typeof source?.repository !== 'string' || !Array.isArray(source?.files)) continue;
+      for (const file of source.files) {
+        if (typeof file?.path !== 'string' || typeof file?.sha !== 'string') continue;
+        const safePath = safeRelativePath(file.path);
+        const key = `${source.repository.toLowerCase()}:${safePath.toLowerCase()}:${file.sha.toLowerCase()}`;
+        const localPath = join(generationDir, game, 'metadata', ...safePath.split('/'));
+        index.set(key, localPath);
+      }
+    }
+  } catch {
+    return new Map();
+  }
+  return index;
+}
+
+function cachedMetadataKey(repository, path, sha) {
+  return `${repository.toLowerCase()}:${safeRelativePath(path).toLowerCase()}:${sha.toLowerCase()}`;
+}
+
+async function resolveMetadataBytes(source, entry, cacheIndex, fetcher = fetchBytes) {
+  const cachedPath = cacheIndex.get(cachedMetadataKey(source.repository, entry.path, entry.sha));
+  if (cachedPath && (await exists(cachedPath))) {
+    const bytes = new Uint8Array(await readFile(cachedPath));
+    return { bytes, cacheHit: true };
+  }
+  const bytes = await fetcher(`https://raw.githubusercontent.com/${source.repository}/${source.commit}/${entry.path}`);
+  return { bytes, cacheHit: false };
+}
+
 async function main() {
-  const [sources, mappingConfig] = await Promise.all([
+  const [sources, mappingConfig, cacheIndex] = await Promise.all([
     readJson(sourceConfigPath),
     readJson(mappingPath),
+    loadCachedMetadataIndex(),
   ]);
   const inventory = {};
   const work = [];
@@ -277,8 +334,12 @@ async function main() {
     for (const entry of entries) work.push({ game, source, entry });
   }
 
+  let cacheHits = 0;
+  let cacheMisses = 0;
   const candidates = await mapWithConcurrency(work, 8, async ({ game, source, entry }) => {
-      const bytes = await fetchBytes(`https://raw.githubusercontent.com/${source.repository}/${source.commit}/${entry.path}`);
+      const { bytes, cacheHit } = await resolveMetadataBytes(source, entry, cacheIndex);
+      if (cacheHit) cacheHits += 1;
+      else cacheMisses += 1;
       const checksum = sha256(bytes);
       if (command === 'update') {
         const localMetadataPath = join(staging, game, 'metadata', ...entry.path.split('/'));
@@ -297,6 +358,7 @@ async function main() {
       return {
         game,
         path: entry.path,
+        asset_category: inferAssetCategory(entry.path),
         checksum,
         status: mapping ? 'mapped_candidate' : 'unmapped',
         canonical_id: mapping?.canonical_id ?? null,
@@ -312,6 +374,8 @@ async function main() {
     generated_at: new Date().toISOString(),
     command,
     inventory,
+    cache_hits: cacheHits,
+    cache_misses: cacheMisses,
     candidate_count: candidates.length,
     unmapped_count: candidates.filter((candidate) => candidate.status === 'unmapped').length,
     empty_target_count: candidates.filter((candidate) => candidate.status === 'mapped_candidate' && candidate.targets.length === 0).length,
@@ -354,4 +418,13 @@ async function main() {
 
 if (isMain) await main();
 
-export { callbackSlot, candidateV2Snapshot, collectTargets, findAmbiguousHashes };
+export {
+  cachedMetadataKey,
+  callbackSlot,
+  candidateV2Snapshot,
+  collectTargets,
+  findAmbiguousHashes,
+  inferAssetCategory,
+  isMetadataPath,
+  resolveMetadataBytes,
+};

@@ -753,7 +753,7 @@
         "element": "Fusion",
         "weapon": "Broadblade",
         "affiliation": "Nethermancer",
-        "faction": "Mengzhou",
+        "faction": "Zhuojun Atelier",
         "release_version": "3.6",
         "thumbnail_provider": "fandom",
         "thumbnail_file": "Resonator Jingran.png",
@@ -962,8 +962,8 @@
         "element": "Electro",
         "weapon": "Broadblade",
         "region": "Huanglong",
-        "affiliation": "Yuezhou, Huanglong",
-        "faction": "Lollo Logistics",
+        "affiliation": "Lollo Logistics",
+        "faction": "Yuezhou",
         "class": "Congenital",
         "release_version": "1.4",
         "thumbnail_provider": "fandom",
@@ -1209,7 +1209,8 @@
         "thumbnail_asset_content_type": "image/webp",
         "thumbnail_asset_source_url": "https://static.wikia.nocookie.net/wutheringwaves/images/a/a2/Resonator_Phrolova.png/revision/latest/",
         "thumbnail_width": 256,
-        "thumbnail_height": 256
+        "thumbnail_height": 256,
+        "faction": "Ostina"
       },
       "thumbnail_path": "assets/wwmi/characters/phrolova.webp"
     },
@@ -3436,6 +3437,34 @@
       "thumbnail_path": "assets/wwmi/weapons/letheanelegy.webp"
     },
     {
+      "name": "Lullaby",
+      "hash_db": {},
+      "tags": [
+        "Lullaby"
+      ],
+      "object_type": "Weapon",
+      "custom_skins": [],
+      "runtime_targets": [],
+      "metadata": {
+        "equipment_kind": "Weapon",
+        "rarity": "S-Rank",
+        "weapon_type": "Pistols",
+        "secondary_stat": "Energy Regen",
+        "acquisition_method": "Weapon Event Convenes",
+        "thumbnail_provider": "fandom",
+        "thumbnail_file": "Weapon Lullaby.png",
+        "thumbnail_url": "https://static.wikia.nocookie.net/wutheringwaves/images/d/d9/Weapon_Lullaby.png/revision/latest/",
+        "thumbnail_source_page": "https://wutheringwaves.fandom.com/wiki/Weapon/List",
+        "thumbnail_asset_path": "assets/wwmi/weapons/lullaby.webp",
+        "thumbnail_asset_sha256": "71bf4247402b1fc960c112af18734e632b58b416427546476ce14fdb6c32edfa",
+        "thumbnail_asset_content_type": "image/webp",
+        "thumbnail_asset_source_url": "https://static.wikia.nocookie.net/wutheringwaves/images/d/d9/Weapon_Lullaby.png/revision/latest/",
+        "thumbnail_width": 1055,
+        "thumbnail_height": 976
+      },
+      "thumbnail_path": "assets/wwmi/weapons/lullaby.webp"
+    },
+    {
       "name": "Lumingloss",
       "hash_db": {},
       "tags": [
@@ -5165,7 +5194,8 @@
         "thumbnail_asset_content_type": "image/webp",
         "thumbnail_asset_source_url": "https://static.wikia.nocookie.net/wutheringwaves/images/b/b8/Weapon_Unspoken_Rue.png/revision/latest/",
         "thumbnail_width": 256,
-        "thumbnail_height": 256
+        "thumbnail_height": 256,
+        "secondary_stat": "Crit. Rate"
       },
       "thumbnail_path": "assets/wwmi/weapons/unspokenrue.webp"
     },

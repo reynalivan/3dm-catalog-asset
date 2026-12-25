@@ -1,0 +1,3370 @@
+{
+  "gimi": {
+    "repository": "SilentNightSound/GI-Model-Importer-Assets",
+    "commit": "2039d16",
+    "files": [
+      {
+        "path": "EnemyData/AbyssHerald/hash.json",
+        "sha": "01c4ba4ddaa73ca8d782051f9257b3a45879b2d8"
+      },
+      {
+        "path": "EnemyData/AbyssLectorElectro/hash.json",
+        "sha": "929ee515d8cac5ae0b8b84ee25d3f21ad09040e1"
+      },
+      {
+        "path": "EnemyData/AbyssLectorPyro/hash.json",
+        "sha": "f68f144425c6c5cfe8122b9759f44afdc2921235"
+      },
+      {
+        "path": "EnemyData/Andrius/hash.json",
+        "sha": "8e51bd9ff4754b0d33e2902b591932ebd9188889"
+      },
+      {
+        "path": "EnemyData/AnnihilationSpecialistMek/hash.json",
+        "sha": "9906e188c88ef221771d04c9c4da6ae967d97162"
+      },
+      {
+        "path": "EnemyData/ArlecchinoBoss/hash.json",
+        "sha": "adcea0f4efa466ebe9825156f49af7d7d831042a"
+      },
+      {
+        "path": "EnemyData/Azhdaha/hash.json",
+        "sha": "2f6bea9a2803e76a7d6c14942e066952e6cabbdf"
+      },
+      {
+        "path": "EnemyData/BigSlimeDendro/hash.json",
+        "sha": "2d24590c6b5f6ad2e86a6e0f0713b73533c04886"
+      },
+      {
+        "path": "EnemyData/BlackSerpentKnightRockBreakerAx/hash.json",
+        "sha": "51e93a9be6048e61bd4939848903cfb4749c10e7"
+      },
+      {
+        "path": "EnemyData/BlackSerpentWindcutter/hash.json",
+        "sha": "42e6a454c9bbc76054bf382ec7a67e207586a6c2"
+      },
+      {
+        "path": "EnemyData/CryoCicinMage/hash.json",
+        "sha": "4ddd904c597d41919cafeb0abda5e3d5d73433a5"
+      },
+      {
+        "path": "EnemyData/CryoHypostasis/hash.json",
+        "sha": "e2161488b6b432cbe190d6d1faf3eb072a4455b0"
+      },
+      {
+        "path": "EnemyData/Dvalin/hash.json",
+        "sha": "82072b8e23d9f2bf9c997e9e92a34b8c364528af"
+      },
+      {
+        "path": "EnemyData/ElectroHypostasis/hash.json",
+        "sha": "6cf061742232f5c3b841ecbcbafb8ddccb4bfefb"
+      },
+      {
+        "path": "EnemyData/ElectroRegisvine/hash.json",
+        "sha": "e66d61562e2777d300907d35d59d10d334f8fc3b"
+      },
+      {
+        "path": "EnemyData/EremiteFloralRingDancer/hash.json",
+        "sha": "c72ebe3ff4ce0d14b2823e473c0e19e51b022d3f"
+      },
+      {
+        "path": "EnemyData/FatuiAgent/hash.json",
+        "sha": "b96fd7d2223a40078675c457ee22581e35174bf4"
+      },
+      {
+        "path": "EnemyData/FatuiAnemoOperative/hash.json",
+        "sha": "a268b5d3c46771ca4c2e4871630c2f0b0875da17"
+      },
+      {
+        "path": "EnemyData/FatuiCryoOperative/hash.json",
+        "sha": "883b62d9ae4a9194666bfa165165539492ad91c2"
+      },
+      {
+        "path": "EnemyData/FatuiElectroCicinMage/hash.json",
+        "sha": "738cc01710054080f36de166b79ea93ea06151fa"
+      },
+      {
+        "path": "EnemyData/FatuiMirrorMaiden/hash.json",
+        "sha": "eb053835738660b297c4d592592bcf12324db124"
+      },
+      {
+        "path": "EnemyData/Hilichurl/hash.json",
+        "sha": "96ecea6424ec4797d6630aef7b648a38757d6693"
+      },
+      {
+        "path": "EnemyData/HilicurlRangerHydro/hash.json",
+        "sha": "334512df1e65eaefb2707beb4972c58bb6a426ea"
+      },
+      {
+        "path": "EnemyData/KairagiFiery/hash.json",
+        "sha": "c2f3a209f435deddf33dce85748ce69f3d966c05"
+      },
+      {
+        "path": "EnemyData/KairagiThunder/hash.json",
+        "sha": "aef2fa28f9c58420a863e524e12c950b1014fd35"
+      },
+      {
+        "path": "EnemyData/LaSignoraHarbingers/hash.json",
+        "sha": "1a25694d1fad0fd3f2016c75b5c19584ae91c362"
+      },
+      {
+        "path": "EnemyData/LawachurlGeo/hash.json",
+        "sha": "0ebc6d9c4f905e4e55eecd457fdc0b7c111b4dba"
+      },
+      {
+        "path": "EnemyData/MagatsuMitakeNarukaminoMikoto/hash.json",
+        "sha": "0803de73dd2a999219c72c5b1e17e21c58a5da24"
+      },
+      {
+        "path": "EnemyData/Mitachurl/hash.json",
+        "sha": "24ddeb275cd1e22406f7c75f527833649bd0698b"
+      },
+      {
+        "path": "EnemyData/RuinGuard/hash.json",
+        "sha": "4fa58ac3170d5277389bff15f9e65a8a0587061c"
+      },
+      {
+        "path": "EnemyData/RuinHunter/hash.json",
+        "sha": "89ea92489762dff7ee744ad77420fa3ba14c19c2"
+      },
+      {
+        "path": "EnemyData/TartagliaDelusion/hash.json",
+        "sha": "eb7afd5552026b212cbc6d367aa73e7b9f56e929"
+      },
+      {
+        "path": "EnemyData/TartagliaHarbingers/hash.json",
+        "sha": "1c96c7ea72d5d4730a241a012879864197873977"
+      },
+      {
+        "path": "EnemyData/TepetlisaurWhelp/hash.json",
+        "sha": "82043b14d49040be4804dad3daf0b932e1d1f212"
+      },
+      {
+        "path": "MiscellaneousData/AranaraFlowerCrown/hash.json",
+        "sha": "48d571db76dac8d7cb1befc698a5d8d1f84fdbe0"
+      },
+      {
+        "path": "MiscellaneousData/BlackCat/hash.json",
+        "sha": "b51c929dab357eddc6234407b54f7b43818d86a9"
+      },
+      {
+        "path": "MiscellaneousData/Celestia/hash.json",
+        "sha": "b7e91e06d2082e6435310cc9ef1980e2e0c4b4ce"
+      },
+      {
+        "path": "MiscellaneousData/CryoCicinMageLatern/hash.json",
+        "sha": "81a5306d353236b77fa42efdec6fcb1460ab5c30"
+      },
+      {
+        "path": "MiscellaneousData/FortuneCat/hash.json",
+        "sha": "293029df30e486656e1307b0d27e4123ea808077"
+      },
+      {
+        "path": "MiscellaneousData/GnosisAnemo/hash.json",
+        "sha": "31eb658d660bf53584048c8d4cda47d415ec8e94"
+      },
+      {
+        "path": "MiscellaneousData/GnosisElectro/hash.json",
+        "sha": "813b1c4ad4c969d17bcc7ad3941abeba8ffcc0c2"
+      },
+      {
+        "path": "MiscellaneousData/GnosisGeo/hash.json",
+        "sha": "092b4ea55b937cc1d49292582722c6810cd167d9"
+      },
+      {
+        "path": "MiscellaneousData/Keqing Ultimate/Kek1/hash.json",
+        "sha": "fd4b29e88064b253384d4589a5326bab5692cc0f"
+      },
+      {
+        "path": "MiscellaneousData/Keqing Ultimate/Kek2/hash.json",
+        "sha": "1f4676ef62005d3bd9679b6f23cdc7d904bdd6bc"
+      },
+      {
+        "path": "MiscellaneousData/Keqing Ultimate/Kek3/hash.json",
+        "sha": "a3accc7484100b0a4485ab1ad33c81864d8967dc"
+      },
+      {
+        "path": "MiscellaneousData/Keqing Ultimate/Kek4/hash.json",
+        "sha": "1c60adbe8ddec8d35cb421357ce037fe758b5a56"
+      },
+      {
+        "path": "MiscellaneousData/Keqing Ultimate/Kek5/hash.json",
+        "sha": "480d93d983ecacf8ec3801117165558a5c0c370c"
+      },
+      {
+        "path": "MiscellaneousData/Keqing Ultimate/KekHead1/hash.json",
+        "sha": "6000a563e66574ae6305fe8184591c0ab79c03b7"
+      },
+      {
+        "path": "MiscellaneousData/Keqing Ultimate/KekHead2/hash.json",
+        "sha": "46944708c69002d1f6231f7467f3239714c5b0f6"
+      },
+      {
+        "path": "MiscellaneousData/Keqing Ultimate/KekHead3/hash.json",
+        "sha": "9359d710ae7c3658bafcf07a288fa53c22ee8367"
+      },
+      {
+        "path": "MiscellaneousData/Keqing Ultimate/KekHead4/hash.json",
+        "sha": "48e25eebc369eef2bc01972d25f4bdaa8e32535a"
+      },
+      {
+        "path": "MiscellaneousData/Keqing Ultimate/KekHead5/hash.json",
+        "sha": "23579c34c7300790b68b337bb91820716afcc731"
+      },
+      {
+        "path": "MiscellaneousData/Keqing Ultimate/KekSwords/hash.json",
+        "sha": "a73a92b2c88eee52014b98c6fa270ef5f4830203"
+      },
+      {
+        "path": "MiscellaneousData/KeqScroll/hash.json",
+        "sha": "7dd8ab09db33683d6bbc8e14a4d9507fd7acf950"
+      },
+      {
+        "path": "MiscellaneousData/KiraraIdleBox/hash.json",
+        "sha": "1dccad37c0fde3816b2d81ab8671fb4a554c3fcd"
+      },
+      {
+        "path": "MiscellaneousData/KokoBook/hash.json",
+        "sha": "d8101e83dfb76aae60588be43ba2ed8f2b4c599f"
+      },
+      {
+        "path": "MiscellaneousData/Liloupar/hash.json",
+        "sha": "642bf076cff76cc3c78ec114c2af25c710da0870"
+      },
+      {
+        "path": "MiscellaneousData/LisaStudentBook/hash.json",
+        "sha": "dee22fe649eb68b60fa0955fba5424d0aea5cd56"
+      },
+      {
+        "path": "MiscellaneousData/LongNeckedRhino/hash.json",
+        "sha": "3264530b4ad07967d58de58a49fa23f8c1e83b94"
+      },
+      {
+        "path": "MiscellaneousData/Moon/hash.json",
+        "sha": "308b20519ad7d99c153fc02b6943a69e190d0ff7"
+      },
+      {
+        "path": "MiscellaneousData/MualaniMaracas/hash.json",
+        "sha": "b418136fbc0ae94ec7211d866f6e3afd37a7f986"
+      },
+      {
+        "path": "MiscellaneousData/MualaniPufferSuit/hash.json",
+        "sha": "6e8ca48b141d461908ba2b4aa9f2c8a179fa87bf"
+      },
+      {
+        "path": "MiscellaneousData/Phobos/hash.json",
+        "sha": "349b9a5090ce48af56fced29f9e579d21276f7d4"
+      },
+      {
+        "path": "MiscellaneousData/Phobos/PhobosStrings/hash.json",
+        "sha": "efa984413fd2fbdc1e9c5b551d5c417f8c167cea"
+      },
+      {
+        "path": "MiscellaneousData/SacredSakura/hash.json",
+        "sha": "10a09de15275a19151f45e0c1b76324aec06769a"
+      },
+      {
+        "path": "MiscellaneousData/SaraWings/hash.json",
+        "sha": "adfe1d4940fa2b013a85670a2949761d7d8c26dd"
+      },
+      {
+        "path": "MiscellaneousData/ShenheGhost/hash.json",
+        "sha": "8fe6f5e7d6fe2bc0fd00f41a3cbe5a9783eab1f4"
+      },
+      {
+        "path": "MiscellaneousData/SigewinneGun/hash.json",
+        "sha": "3257ff25b3548c2d0273bad1301e641aeb644f55"
+      },
+      {
+        "path": "MiscellaneousData/SignoraWhip/hash.json",
+        "sha": "4e4bbbbad11f704f2dbacf19c96c88fe7c143c72"
+      },
+      {
+        "path": "MiscellaneousData/SucroseBeaker/hash.json",
+        "sha": "21eb08a39c2032a6e949ae77ba721e8b6b0af2bf"
+      },
+      {
+        "path": "MiscellaneousData/SucroseBone/hash.json",
+        "sha": "09c2cc203aac0696242808031f075b748d62fb70"
+      },
+      {
+        "path": "MiscellaneousData/SucroseTestTube/hash.json",
+        "sha": "60e31d3a7fbe6acc1953f868300fef387b41a074"
+      },
+      {
+        "path": "MiscellaneousData/Sybilla/hash.json",
+        "sha": "5a8ca775215e5386db1c3612f40f43d8d5855ebd"
+      },
+      {
+        "path": "MiscellaneousData/TheSevenBarbatos/hash.json",
+        "sha": "237316b855aa4f9b349232b466a90aad6d89ab5e"
+      },
+      {
+        "path": "MiscellaneousData/TheSevenBeelzebul/hash.json",
+        "sha": "8aff52c2f05acea204b0e6264e057c49c92e59e9"
+      },
+      {
+        "path": "MiscellaneousData/TheSevenKusanali/hash.json",
+        "sha": "468599b84b7b42d57f421647ae282a15c52120cf"
+      },
+      {
+        "path": "MiscellaneousData/TheSevenMorax/hash.json",
+        "sha": "28b901172e8d3041f9f3b1d3b60ecd3d45e728f0"
+      },
+      {
+        "path": "MiscellaneousData/TheSevenPart/hash.json",
+        "sha": "e7278705ff01d60ad38fcd716983cc13f7c7613f"
+      },
+      {
+        "path": "MiscellaneousData/VentiStatue/hash.json",
+        "sha": "67dc5cbd635aa1b33cc9a0099d5c23f1b0e149c6"
+      },
+      {
+        "path": "MiscellaneousData/Waverider/hash.json",
+        "sha": "1d71958f328d90b7426b16589a871cde41d558a2"
+      },
+      {
+        "path": "MiscellaneousData/XilonenTurnTables/hash.json",
+        "sha": "35d4e9ba6a1a2eeb1de10ccc088f8c3bf12a5177"
+      },
+      {
+        "path": "MiscellaneousData/XingBook/hash.json",
+        "sha": "3d54c092c2ee560ccea7f15f44e79a76e5420ec0"
+      },
+      {
+        "path": "MiscellaneousData/YaeMiko5Tails/hash.json",
+        "sha": "75525ce090c34fae6b1873370bfa6beb52e2b6c3"
+      },
+      {
+        "path": "MiscellaneousData/YunJinStick/hash.json",
+        "sha": "64768b7921957296b48e02f3e9761762d9d206fa"
+      },
+      {
+        "path": "NPCData/Asmoday/hash.json",
+        "sha": "1a9f22833ef4501e9326367b4218b5c0c2be786c"
+      },
+      {
+        "path": "NPCData/BaronBunny/hash.json",
+        "sha": "225597aa7b68af278d87b14a850d22ced54fdf04"
+      },
+      {
+        "path": "NPCData/CapitanoNPC/CapitanoNPCCloak/hash.json",
+        "sha": "4d336bc35964462a444a0603e33b7a771f1a88ae"
+      },
+      {
+        "path": "NPCData/CapitanoNPC/hash.json",
+        "sha": "a45459de20f6dc81b15b1e4ec469eef2e643123d"
+      },
+      {
+        "path": "NPCData/Chubby/hash.json",
+        "sha": "724605294dba0ee3bc15fbee2aa5d7c10f33efec"
+      },
+      {
+        "path": "NPCData/Crab/Crab/hash.json",
+        "sha": "d1feb452521af01982606167cf9b0e2060cbb855"
+      },
+      {
+        "path": "NPCData/Dainsleif/hash.json",
+        "sha": "2045b2b0a54c9718084ed3f53bd415e832971b1f"
+      },
+      {
+        "path": "NPCData/DainsleifFace/hash.json",
+        "sha": "e2b5a5a3ae5697fe12d870ea680fbc06bed2de00"
+      },
+      {
+        "path": "NPCData/Dottore/hash.json",
+        "sha": "a48afef298b6454a0dd59f36b49b4b9198ac7274"
+      },
+      {
+        "path": "NPCData/Focalors/hash.json",
+        "sha": "5e224efa5a1576c6f1dc5d851a614c4740b8615b"
+      },
+      {
+        "path": "NPCData/Fujin/FujinBody/hash.json",
+        "sha": "242a6322e464ac93f66132557dfd165f10e5ae07"
+      },
+      {
+        "path": "NPCData/Fujin/FujinFace/hash.json",
+        "sha": "e67d7eeeb7dabc0185a49923c462161ff3b6306a"
+      },
+      {
+        "path": "NPCData/Fujin/FujinHair/hash.json",
+        "sha": "dacfa852ffa471c82a237a1426e324572edc8a58"
+      },
+      {
+        "path": "NPCData/Furina(NPC) pre4-2/hash.json",
+        "sha": "4b1c2cd5578a0d022ce6c4cc9448f40b995670b1"
+      },
+      {
+        "path": "NPCData/Guoba/hash.json",
+        "sha": "5166991f574e6939c2475d985c662cc2a1e71ce0"
+      },
+      {
+        "path": "NPCData/Jeht/hash.json",
+        "sha": "c7c8eee85242ae7367b16307cb37103e2d9e1e70"
+      },
+      {
+        "path": "NPCData/Katheryne/hash.json",
+        "sha": "e2c5a415e69ee22930091587db130e3e26c0e161"
+      },
+      {
+        "path": "NPCData/LaSignora/hash.json",
+        "sha": "1439c3f67d1c8e9c99ac1190a55afcebae57c3b3"
+      },
+      {
+        "path": "NPCData/LaSignoraFace/hash.json",
+        "sha": "6b0529622ad8fb183ac96fed2a263f8a998fe854"
+      },
+      {
+        "path": "NPCData/Lingyuan/hash.json",
+        "sha": "1e8225e6258cb4ca15f14cb78d3e5875fdbbd816"
+      },
+      {
+        "path": "NPCData/LittleOne/hash.json",
+        "sha": "e3ab77ea1ff04c8cd4a5dfe826259ca52cbeb4a4"
+      },
+      {
+        "path": "NPCData/LoliNahida/hash.json",
+        "sha": "b41f2e9025728efc0ea292c1a00afe22ca6fbf9a"
+      },
+      {
+        "path": "NPCData/MaryAnn/hash.json",
+        "sha": "8f18cbe9cbd0e7ab3518a098c433947b8830c9a7"
+      },
+      {
+        "path": "NPCData/MaryAnnFace/hash.json",
+        "sha": "5ba80451883d9d28ba726266b4b29ef6f12a9c9a"
+      },
+      {
+        "path": "NPCData/MavuikaFlamingHairTop/hash.json",
+        "sha": "6846127891e57a35b3bceb24cff2d6d145c91d94"
+      },
+      {
+        "path": "NPCData/Octobaby/hash.json",
+        "sha": "73c7c516cbcfb9ad6e8a59175c45896c56a8bf07"
+      },
+      {
+        "path": "NPCData/Oz/hash.json",
+        "sha": "733bbf8dde4ec953dca849e56477fa11b739310d"
+      },
+      {
+        "path": "NPCData/Paimon/hash.json",
+        "sha": "14f4991d63c9357213844115ef8603dc64eed2b4"
+      },
+      {
+        "path": "NPCData/PaimonFace/hash.json",
+        "sha": "a30c1edc89a1165932046d575d1b55eccf698c78"
+      },
+      {
+        "path": "NPCData/RexLapis/hash.json",
+        "sha": "0786189d0028c50918bed12639f8bb208848010b"
+      },
+      {
+        "path": "NPCData/Scaramouche/hash.json",
+        "sha": "f0239bdb0a13d0930e2990a5c552edea5922a7c1"
+      },
+      {
+        "path": "NPCData/ScaramoucheFace/hash.json",
+        "sha": "0d70826e213a7bec8c24b3206b625f9023ef10b5"
+      },
+      {
+        "path": "NPCData/SimulankaAlpaca/hash.json",
+        "sha": "904af9cea790c007b64f26642a2c0273f0fb8c00"
+      },
+      {
+        "path": "NPCData/SimulankaFlyingSquirrel/hash.json",
+        "sha": "89445867b799dfa20d59c11e5a481b885a58455a"
+      },
+      {
+        "path": "NPCData/SimulankaFlyingSquirrelCimest/hash.json",
+        "sha": "e80268e71a624f575a1c106f6fc6d4004fbb06a0"
+      },
+      {
+        "path": "NPCData/SimulankaFrog/hash.json",
+        "sha": "1c7b43b172aa8c5c15d8d34d94819403e94f369a"
+      },
+      {
+        "path": "NPCData/SimulankaFrogFaurobert/hash.json",
+        "sha": "23fb3a36804a17d40ae8e7f3c187f1195440290b"
+      },
+      {
+        "path": "NPCData/SimulankaGopher/hash.json",
+        "sha": "73181cbba378911aeefe51bc66d543e00646af66"
+      },
+      {
+        "path": "NPCData/SimulankaHamsterSmall/hash.json",
+        "sha": "0c7c8063764a8850aacbd88fe89ee06d441240c2"
+      },
+      {
+        "path": "NPCData/SimulankaMiniDurin/hash.json",
+        "sha": "12da801dc39f98e938036ee1a38d5738c8668589"
+      },
+      {
+        "path": "NPCData/SimulankaToyCitizen/hash.json",
+        "sha": "4ffbc7b8acc585cf4d52a217df96ffd6b2cd54fc"
+      },
+      {
+        "path": "NPCData/SimulankaToyGuard/hash.json",
+        "sha": "11041adec4e74bf7d13143c799810de64f066261"
+      },
+      {
+        "path": "NPCData/SimulankaToyMiner/hash.json",
+        "sha": "61eb4fc5b041d5b23e75dd25c5f994da37b77cb5"
+      },
+      {
+        "path": "NPCData/Ushi/hash.json",
+        "sha": "e51802613c23da80168a79c3f9602d0efae060e0"
+      },
+      {
+        "path": "NPCData/Wolfy/hash.json",
+        "sha": "8f1abb701f58b6515cd5346f0d96bfffd71d012f"
+      },
+      {
+        "path": "NPCData/WolfyCouch/hash.json",
+        "sha": "1c9fe6a4f9479948403412cf9e827ee5c7737da6"
+      },
+      {
+        "path": "PlayerCharacterData/Aino/hash.json",
+        "sha": "8e07eb16e63e580660b339d3bec921f7e81ee64d"
+      },
+      {
+        "path": "PlayerCharacterData/Albedo/hash.json",
+        "sha": "8a68ae4b0c65bafbc95717504ee7c8953d2c02fc"
+      },
+      {
+        "path": "PlayerCharacterData/Alhaitham/hash.json",
+        "sha": "cec531391dcd146a5271392b7629f39859c9adfd"
+      },
+      {
+        "path": "PlayerCharacterData/Aloy/hash.json",
+        "sha": "3e802e56b9776f4af46b1422c3f383347ee0d6ce"
+      },
+      {
+        "path": "PlayerCharacterData/Amber/hash.json",
+        "sha": "d2411fa75dbb8d617704fdfe665e2b8d80717603"
+      },
+      {
+        "path": "PlayerCharacterData/AmberCN/hash.json",
+        "sha": "9fa940035ae08a11b7ec488627fb2da695a21ccf"
+      },
+      {
+        "path": "PlayerCharacterData/AratakiItto/hash.json",
+        "sha": "ada8c8c68ed04c4fd60c6c24956b54f16216d7aa"
+      },
+      {
+        "path": "PlayerCharacterData/Arlecchino/hash.json",
+        "sha": "92f1e28f8cb2c2cf31b969345bfc995fb9321c64"
+      },
+      {
+        "path": "PlayerCharacterData/AyakaSpringbloom/hash.json",
+        "sha": "db6c8484e3b1d2fff2cfa73c98b77ae587a66cf9"
+      },
+      {
+        "path": "PlayerCharacterData/Baizhu/hash.json",
+        "sha": "269a1b4f63df578ff35987e7d9915739dc1ebab2"
+      },
+      {
+        "path": "PlayerCharacterData/Barbara/hash.json",
+        "sha": "ac18bacb597962ee272ad28ef3fe92e34c4e330b"
+      },
+      {
+        "path": "PlayerCharacterData/BarbaraSummertime/hash.json",
+        "sha": "7e90b0f4c479bda22c590c1ec0846143959db9fd"
+      },
+      {
+        "path": "PlayerCharacterData/Beidou/hash.json",
+        "sha": "3d75d69f83c918f651755ff66a52bf1bb44220fb"
+      },
+      {
+        "path": "PlayerCharacterData/Bennett/hash.json",
+        "sha": "bfb4ee0b6f4a3c7ad794a1ddfde754b7d631738f"
+      },
+      {
+        "path": "PlayerCharacterData/Candace/hash.json",
+        "sha": "68ed15785d872aaf613b395c2c08329c35c0b4be"
+      },
+      {
+        "path": "PlayerCharacterData/Charlotte/hash.json",
+        "sha": "5284ba1befa3af4c0e9743b52804716dd7c60b5a"
+      },
+      {
+        "path": "PlayerCharacterData/Chasca/hash.json",
+        "sha": "7f5eb4f2bd30915295c1b81b3e20056765e51c43"
+      },
+      {
+        "path": "PlayerCharacterData/Chevreuse/hash.json",
+        "sha": "59be318d8547dcd9f0724776f41cfa88460a6bfa"
+      },
+      {
+        "path": "PlayerCharacterData/Chiori/hash.json",
+        "sha": "8eec4b2cc04b85793a705b5df25aceedf4770d4a"
+      },
+      {
+        "path": "PlayerCharacterData/Chongyun/hash.json",
+        "sha": "756ed63073cb46ce88767c34c9e6f08342f9412a"
+      },
+      {
+        "path": "PlayerCharacterData/Citlali/hash.json",
+        "sha": "a8ca577b5e0a8ae2dfb891ba8f135d5fe98720a9"
+      },
+      {
+        "path": "PlayerCharacterData/Clorinde/hash.json",
+        "sha": "fb9106b1da940820a820314abb7b8efbeb4bc251"
+      },
+      {
+        "path": "PlayerCharacterData/Collei/hash.json",
+        "sha": "609f977d31dd94d81ba6c070f038a347ba0177c3"
+      },
+      {
+        "path": "PlayerCharacterData/Columbina/hash.json",
+        "sha": "421ffb46abb9702ef22c96e4b7f31f76a03dcaaf"
+      },
+      {
+        "path": "PlayerCharacterData/Cyno/hash.json",
+        "sha": "6c1b6a16b9b38c60473847c293c2f6ed4aad0794"
+      },
+      {
+        "path": "PlayerCharacterData/Dahlia/hash.json",
+        "sha": "327f1ff870d87ea674a943fdc55b609507974141"
+      },
+      {
+        "path": "PlayerCharacterData/Dehya/hash.json",
+        "sha": "afa7af9302259c2165df0189fc33e107607971d2"
+      },
+      {
+        "path": "PlayerCharacterData/Diluc/hash.json",
+        "sha": "1a111a836660e0a9e3a14cc8e1980ce8cff0620d"
+      },
+      {
+        "path": "PlayerCharacterData/DilucFlamme/hash.json",
+        "sha": "13d16eef080b080a1f4dff63c632f85b2b27928d"
+      },
+      {
+        "path": "PlayerCharacterData/Diona/hash.json",
+        "sha": "c6d9eef40a3181520638ba7983430d9c2af8d064"
+      },
+      {
+        "path": "PlayerCharacterData/Dori/hash.json",
+        "sha": "7e65d03e0828677082310f4427f9a130c0eddae8"
+      },
+      {
+        "path": "PlayerCharacterData/Durin/hash.json",
+        "sha": "3c6f2f0c2b032680826d565f1a6fd11f9b568949"
+      },
+      {
+        "path": "PlayerCharacterData/Emilie/hash.json",
+        "sha": "c17f75c308e9198991af7499275e12f65b556606"
+      },
+      {
+        "path": "PlayerCharacterData/Escoffier/hash.json",
+        "sha": "f4f198c58b59dd9eba4398352f60f98bd010aa57"
+      },
+      {
+        "path": "PlayerCharacterData/Eula/hash.json",
+        "sha": "a510bd10a2aa643b4e6215955853a2648a6a2e79"
+      },
+      {
+        "path": "PlayerCharacterData/Faruzan/hash.json",
+        "sha": "8ce6a8a2b5f78ece2435a6514965d29402d128ad"
+      },
+      {
+        "path": "PlayerCharacterData/Fischl/hash.json",
+        "sha": "f4a747b90ffc68b1ca79176048f79abb149aabe8"
+      },
+      {
+        "path": "PlayerCharacterData/FischlHighness/hash.json",
+        "sha": "64b4adb7e9925fe09d0b1b3dc2fda1e60b1f859a"
+      },
+      {
+        "path": "PlayerCharacterData/Flins/hash.json",
+        "sha": "bceb468b88799d2ea3ebbbce48af18e20bcecd06"
+      },
+      {
+        "path": "PlayerCharacterData/Freminet/hash.json",
+        "sha": "8a0e0ae9f2de2bcee1c9c7ad91ca0bd732d1bc79"
+      },
+      {
+        "path": "PlayerCharacterData/Furina/hash.json",
+        "sha": "aaa4cfcb69ddfb950e341bf41ec07450a6ab73a4"
+      },
+      {
+        "path": "PlayerCharacterData/GaMing/hash.json",
+        "sha": "750f2c45558c71133d3bfcf32f2b63b4cb473f85"
+      },
+      {
+        "path": "PlayerCharacterData/Ganyu/hash.json",
+        "sha": "e99d29face4b9761778114d702857d1ccb66b0e5"
+      },
+      {
+        "path": "PlayerCharacterData/GanyuTwilight/hash.json",
+        "sha": "534999188a7a1bc98f87b4380219a52771ef35e0"
+      },
+      {
+        "path": "PlayerCharacterData/Gorou/hash.json",
+        "sha": "867e577bf94174c59d0af897eb5c39454fcef6a3"
+      },
+      {
+        "path": "PlayerCharacterData/Heizou/hash.json",
+        "sha": "e7876d353a0b6964fae193f1692b1266db301eb1"
+      },
+      {
+        "path": "PlayerCharacterData/HuTao/hash.json",
+        "sha": "cc5838c12f44a43e097fdce73c525417c0d91b91"
+      },
+      {
+        "path": "PlayerCharacterData/Iansan/hash.json",
+        "sha": "7aa4ab49e4e25a86a4b8d8eecdc992b7f773a8c7"
+      },
+      {
+        "path": "PlayerCharacterData/Ifa/hash.json",
+        "sha": "ceabcb7adc8363b448702e2e75b4709afad7001d"
+      },
+      {
+        "path": "PlayerCharacterData/Illuga/hash.json",
+        "sha": "4582696644503f0213a5d755dd59a6693f49fc65"
+      },
+      {
+        "path": "PlayerCharacterData/Ineffa/hash.json",
+        "sha": "2c67d1135b352e04bbf2bb039e5498a8409472cd"
+      },
+      {
+        "path": "PlayerCharacterData/Jahoda/hash.json",
+        "sha": "f711c9eff500e98b90f636d6371959fbec48257c"
+      },
+      {
+        "path": "PlayerCharacterData/Jean/hash.json",
+        "sha": "805a1e15761f4154dd6b5c60a582c0164570c602"
+      },
+      {
+        "path": "PlayerCharacterData/JeanCN/hash.json",
+        "sha": "805a1e15761f4154dd6b5c60a582c0164570c602"
+      },
+      {
+        "path": "PlayerCharacterData/Kachina/hash.json",
+        "sha": "284a17d887acba0bb4c3df3356bba753646449cf"
+      },
+      {
+        "path": "PlayerCharacterData/KaedeharaKazuha/hash.json",
+        "sha": "49fd01d5d0cfc953dddc4dc752f88336e9889e7b"
+      },
+      {
+        "path": "PlayerCharacterData/Kaeya/hash.json",
+        "sha": "44929cf6fbf32236c8d3994fe320564253ceae2d"
+      },
+      {
+        "path": "PlayerCharacterData/KaeyaSailwind/hash.json",
+        "sha": "1e1b4440479eb5c5f7c5b139e598dd45bd6402bb"
+      },
+      {
+        "path": "PlayerCharacterData/KamisatoAyaka/hash.json",
+        "sha": "fe5a80b72c06a8da15c5557e469c77982d5a10e4"
+      },
+      {
+        "path": "PlayerCharacterData/KamisatoAyato/hash.json",
+        "sha": "b8991ee3e2f22d695e2501d9745a336b8e04bf5c"
+      },
+      {
+        "path": "PlayerCharacterData/Kaveh/hash.json",
+        "sha": "70dccf74585faa126b5d6ab7176495f8bf6bfc47"
+      },
+      {
+        "path": "PlayerCharacterData/Keqing/hash.json",
+        "sha": "3f0fa92adc546531bce7a49a00d17a8773ff2f36"
+      },
+      {
+        "path": "PlayerCharacterData/KeqingOpulent/hash.json",
+        "sha": "69b8193c7b2725d90c92f17672d7e9f0a61fdd43"
+      },
+      {
+        "path": "PlayerCharacterData/Kinich/hash.json",
+        "sha": "664ee860820183b81224e9d5ade37490922f2dbc"
+      },
+      {
+        "path": "PlayerCharacterData/Kirara/hash.json",
+        "sha": "f99a5da5b535d11a6f4fc6cf73855766b8c41c52"
+      },
+      {
+        "path": "PlayerCharacterData/Klee/hash.json",
+        "sha": "a5eaba59d94479c51ae93ab183c4246a4b566107"
+      },
+      {
+        "path": "PlayerCharacterData/KleeBlossomingStarlight/hash.json",
+        "sha": "629d4b71ad09e8a8ed58bd4896a2337b88e3f4f7"
+      },
+      {
+        "path": "PlayerCharacterData/KujouSara/hash.json",
+        "sha": "6d82f97c17330ed19039a999dd043667b2a0c6e5"
+      },
+      {
+        "path": "PlayerCharacterData/KukiShinobu/hash.json",
+        "sha": "d424684cc92cc3e5836da163adbfd9c3293a98e6"
+      },
+      {
+        "path": "PlayerCharacterData/Lauma/hash.json",
+        "sha": "644727a9b0c8167b4bab603170c47f5ec593b628"
+      },
+      {
+        "path": "PlayerCharacterData/Layla/hash.json",
+        "sha": "67ed751fd12e02c6664f8209ba1d0183c15ba12f"
+      },
+      {
+        "path": "PlayerCharacterData/Linnea/hash.json",
+        "sha": "e88f46ea8a2d6f489c7e850ceac7de130c5973e5"
+      },
+      {
+        "path": "PlayerCharacterData/Lisa/hash.json",
+        "sha": "80e90104c05c1dfc64244486d73cba6ab5927d6c"
+      },
+      {
+        "path": "PlayerCharacterData/LisaStudent/hash.json",
+        "sha": "4738c5956f7816649c9a97fee53b5049fc2ffceb"
+      },
+      {
+        "path": "PlayerCharacterData/Lohen/hash.json",
+        "sha": "218ccd9c5d85304563777f88a950c740e360a875"
+      },
+      {
+        "path": "PlayerCharacterData/Lynette/hash.json",
+        "sha": "5197f7d7018404d17df9b442d5b27576cdc1454e"
+      },
+      {
+        "path": "PlayerCharacterData/Lyney/hash.json",
+        "sha": "c66e8fd49d2edc921f55a2ecd55d83e07390d0ad"
+      },
+      {
+        "path": "PlayerCharacterData/Mavuika/hash.json",
+        "sha": "d4aec2b2390a9117733202cf409264b41116ef0b"
+      },
+      {
+        "path": "PlayerCharacterData/Mika/hash.json",
+        "sha": "0a2855b44747df0c7d2e757719af0d903fc12851"
+      },
+      {
+        "path": "PlayerCharacterData/Mizuki/hash.json",
+        "sha": "8ea68da52d5dc8d927f12883807a045d4ad75d8a"
+      },
+      {
+        "path": "PlayerCharacterData/Mona/hash.json",
+        "sha": "13f2815d4bb5244ff7668dcc3db25a2fac298cc4"
+      },
+      {
+        "path": "PlayerCharacterData/MonaCN/hash.json",
+        "sha": "322fb4df6100dd01b9caf6e5a2782c5486621f7f"
+      },
+      {
+        "path": "PlayerCharacterData/Mualani/hash.json",
+        "sha": "37c938a461e35c7ca69f737d56729fb8ecbd0cc0"
+      },
+      {
+        "path": "PlayerCharacterData/Nahida/hash.json",
+        "sha": "45c9efd68f6226c98e29982664af4684fbaaf55b"
+      },
+      {
+        "path": "PlayerCharacterData/Navia/hash.json",
+        "sha": "b188ddcf463c64eac489d35bc570acd34ae55aee"
+      },
+      {
+        "path": "PlayerCharacterData/Nefer/hash.json",
+        "sha": "f793e32c83c8b1d3f44433ccff62f04157b75a6a"
+      },
+      {
+        "path": "PlayerCharacterData/Neuvillette/hash.json",
+        "sha": "eea31880d47abe5c4324a5ad7e37e5b374274ba2"
+      },
+      {
+        "path": "PlayerCharacterData/Nicole/hash.json",
+        "sha": "74f32c198f9acca3f35300a9b1a765f5be3835e2"
+      },
+      {
+        "path": "PlayerCharacterData/Nilou/hash.json",
+        "sha": "b889702d3b0d509e93903e096a1d036156f536d2"
+      },
+      {
+        "path": "PlayerCharacterData/Ningguang/hash.json",
+        "sha": "bf98fe09b57b215bd74389369c34028ba98aaa88"
+      },
+      {
+        "path": "PlayerCharacterData/NingguangOrchid/hash.json",
+        "sha": "18b2a23b07593a086ca36a23ed3972fc5beb7f44"
+      },
+      {
+        "path": "PlayerCharacterData/Noelle/hash.json",
+        "sha": "8912b849ffdbf6df228782ad31b27f07afc01bf9"
+      },
+      {
+        "path": "PlayerCharacterData/Ororon/hash.json",
+        "sha": "194c99f9c92e2af6bdd3c81f589058c375baca3d"
+      },
+      {
+        "path": "PlayerCharacterData/Prune/hash.json",
+        "sha": "93923aadceb50cbe99a86e57e30ab7ecc52e638a"
+      },
+      {
+        "path": "PlayerCharacterData/Qiqi/hash.json",
+        "sha": "40c495aa2fa2754ac8de1f034a4fcf66a50f7e6d"
+      },
+      {
+        "path": "PlayerCharacterData/RaidenShogun/hash.json",
+        "sha": "e0eb12b7b5c5e6f0ea65818cf62ad23a560345ad"
+      },
+      {
+        "path": "PlayerCharacterData/Razor/hash.json",
+        "sha": "9890dcee045347e2888bcd4e46dd269ba9d917c3"
+      },
+      {
+        "path": "PlayerCharacterData/Rosaria/hash.json",
+        "sha": "f7adb5ddc1b317b73e520cf16e7fa089a435164e"
+      },
+      {
+        "path": "PlayerCharacterData/RosariaCN/hash.json",
+        "sha": "b419b017990b2bf678d0fca689b27f8de6cac3e4"
+      },
+      {
+        "path": "PlayerCharacterData/Sandrone/hash.json",
+        "sha": "984ae455833669d870cd22a481ad8434ec033f92"
+      },
+      {
+        "path": "PlayerCharacterData/SangonomiyaKokomi/hash.json",
+        "sha": "4488e8fc9bbc01a0a06fae04d9bf851c8877b85e"
+      },
+      {
+        "path": "PlayerCharacterData/Sayu/hash.json",
+        "sha": "4cac5d530db15df8e07bcfaef782169a38aec41f"
+      },
+      {
+        "path": "PlayerCharacterData/Sethos/hash.json",
+        "sha": "58463010569077e7a9ca9770457140eaaaa48f39"
+      },
+      {
+        "path": "PlayerCharacterData/Shenhe/hash.json",
+        "sha": "8fb4536d66f832482dcf7715873f7dc099747006"
+      },
+      {
+        "path": "PlayerCharacterData/ShenheFrostFlower/hash.json",
+        "sha": "3759761f2bd7d11075938794fa70f1cc72ea0134"
+      },
+      {
+        "path": "PlayerCharacterData/Sigewinne/hash.json",
+        "sha": "cf446010a6ba1a26df2a2c3711acba41bdee7da6"
+      },
+      {
+        "path": "PlayerCharacterData/Skirk/hash.json",
+        "sha": "529d4a1bf1830c7e2a82e3f8fc993ff03e79d176"
+      },
+      {
+        "path": "PlayerCharacterData/Sucrose/hash.json",
+        "sha": "9119ad3943f7dd34faff8276d1802d63d139eb56"
+      },
+      {
+        "path": "PlayerCharacterData/Tartaglia/hash.json",
+        "sha": "8ad6071b658e5d1bb2864d466de8888dfd467964"
+      },
+      {
+        "path": "PlayerCharacterData/Thoma/hash.json",
+        "sha": "6899202266b61deada5225f013eadddd3bbe69ca"
+      },
+      {
+        "path": "PlayerCharacterData/Tighnari/hash.json",
+        "sha": "da142a54abafb47941345d3aeb42a7b6cb226519"
+      },
+      {
+        "path": "PlayerCharacterData/TravelerBoy/hash.json",
+        "sha": "f81b718d645072da5aad41fa6603b37ce42b53a6"
+      },
+      {
+        "path": "PlayerCharacterData/TravelerGirl/hash.json",
+        "sha": "c4b99ec4a590a94ca0b75513692eba66f996866e"
+      },
+      {
+        "path": "PlayerCharacterData/Varesa/hash.json",
+        "sha": "180017d7f7e4687a041d48844cdedbae6c183619"
+      },
+      {
+        "path": "PlayerCharacterData/Varka/hash.json",
+        "sha": "5206d604815f02e7b0c51e84d8810859682ade68"
+      },
+      {
+        "path": "PlayerCharacterData/Venti/hash.json",
+        "sha": "192e0eeb160d8db84fe5b7c26eca3de90ad1f811"
+      },
+      {
+        "path": "PlayerCharacterData/Wanderer/hash.json",
+        "sha": "992c6373133e50d1c1bcf5607ca07f95f31eb3cf"
+      },
+      {
+        "path": "PlayerCharacterData/Wriothesley/hash.json",
+        "sha": "90fe6cabdf28430c3ae8f266f01d9580adfe4988"
+      },
+      {
+        "path": "PlayerCharacterData/Xiangling/hash.json",
+        "sha": "8c460041fe24a866f519f88af55dbc8ba917f508"
+      },
+      {
+        "path": "PlayerCharacterData/Xianyun/hash.json",
+        "sha": "75e26b2540cdb28a5d40591621eb537e0af41b36"
+      },
+      {
+        "path": "PlayerCharacterData/Xiao/hash.json",
+        "sha": "8d5e6e5f2cbb0e3cfde900ca9276cd546bba0802"
+      },
+      {
+        "path": "PlayerCharacterData/Xilonen/hash.json",
+        "sha": "bb675aa3c66855c76f3c90c119389a99174d3924"
+      },
+      {
+        "path": "PlayerCharacterData/Xilonen/XilonenCoat/hash.json",
+        "sha": "488dc1fbd5354007ef52fc594adaa020431ce376"
+      },
+      {
+        "path": "PlayerCharacterData/Xilonen/XilonenSkates/hash.json",
+        "sha": "cb0d172c3a117aeccf9202707941209f0ce867f9"
+      },
+      {
+        "path": "PlayerCharacterData/Xingqiu/hash.json",
+        "sha": "8c27025a1b190823a0c0f2b321139d8ee32e076d"
+      },
+      {
+        "path": "PlayerCharacterData/XingqiuBamboo/hash.json",
+        "sha": "0d1b085ef638ebafdfcfd7c02b9fb20701bbdcb2"
+      },
+      {
+        "path": "PlayerCharacterData/Xinyan/hash.json",
+        "sha": "cad2422a162ecfd22d47528936279dd22e14e1bf"
+      },
+      {
+        "path": "PlayerCharacterData/YaeMiko/hash.json",
+        "sha": "bc17d563de0c7883f86a90ad5e5ffb0623017337"
+      },
+      {
+        "path": "PlayerCharacterData/Yanfei/hash.json",
+        "sha": "4fdb280147fa2c088440341037f92fea4d72d50e"
+      },
+      {
+        "path": "PlayerCharacterData/YaoYao/hash.json",
+        "sha": "8ee460c82a25853b259e6ab4af524ab6420e3041"
+      },
+      {
+        "path": "PlayerCharacterData/Yelan/hash.json",
+        "sha": "e1ea17ff6acf7cc6ff600e6a6be7eef1257f95a6"
+      },
+      {
+        "path": "PlayerCharacterData/Yoimiya/hash.json",
+        "sha": "697bb2c24e41146456e9ed4476a5a6fe540f0ad2"
+      },
+      {
+        "path": "PlayerCharacterData/YunJin/hash.json",
+        "sha": "4fe49b553458bf3241923413ce079484b8b383ef"
+      },
+      {
+        "path": "PlayerCharacterData/Zhongli/hash.json",
+        "sha": "d8d09ece8674fa091d162a9a5158e91a1a6edc60"
+      },
+      {
+        "path": "PlayerCharacterData/Zibai/hash.json",
+        "sha": "c6b991b504689e919a7c8ff5ef8c40dfee1e5251"
+      },
+      {
+        "path": "SkillData/Ajaw/hash.json",
+        "sha": "8f1b7779973606eb81d4aa730adadd358d6a39ec"
+      },
+      {
+        "path": "SkillData/ArrowBow/hash.json",
+        "sha": "75a7130fc9e7acfc1426832de8ce7ccc13095ca9"
+      },
+      {
+        "path": "SkillData/BarbatosHolyLyre/hash.json",
+        "sha": "f02fa91de49d2d5957b533d829b85ae7b01a32d9"
+      },
+      {
+        "path": "SkillData/CandaceShield/CandaceShield/hash.json",
+        "sha": "155f98050c278aa173ddc908c215e1c171f1fbcd"
+      },
+      {
+        "path": "SkillData/CatBox/hash.json",
+        "sha": "d255ecf27da1addb69e918134121870fa6d0b47f"
+      },
+      {
+        "path": "SkillData/ChioriTamoto/Tamoto/hash.json",
+        "sha": "2dd78df162b9a447bc3b812cc61d5d8c16a176ef"
+      },
+      {
+        "path": "SkillData/ChioriTamoto/TamotoScissors/hash.json",
+        "sha": "7cbcd4f6496a83b366ff6022f62dab41ff6c92df"
+      },
+      {
+        "path": "SkillData/ColleiCuileinAnbar/hash.json",
+        "sha": "4dca673d2261cf48d597cfad48ed90e82ac11599"
+      },
+      {
+        "path": "SkillData/CynoWolfMask/hash.json",
+        "sha": "d572fa9da12fd2d099bf7e5cd3184ea7d62a08b2"
+      },
+      {
+        "path": "SkillData/EulaECape/hash.json",
+        "sha": "99ea9233c72531c1313fb5df637a53fa515af118"
+      },
+      {
+        "path": "SkillData/FaruzanPolyhedron/hash.json",
+        "sha": "11cbce370eb83b58c8d9a0c7a13adb92818025e8"
+      },
+      {
+        "path": "SkillData/FoxPole/hash.json",
+        "sha": "e7bd234f4e126af82f14ffb4f54c26c4b4756bd7"
+      },
+      {
+        "path": "SkillData/FurinaSalonSolitaire/GentilhommeUsher/hash.json",
+        "sha": "6c8c256e231a0e19a9c07dd0a213aeaba785560d"
+      },
+      {
+        "path": "SkillData/FurinaSalonSolitaire/MademoiselleCrabaletta/hash.json",
+        "sha": "eb1fe9cccf55869263cd9f0c15628fb9e3ec2957"
+      },
+      {
+        "path": "SkillData/FurinaSalonSolitaire/SingerofManyWaters/hash.json",
+        "sha": "cb88120fb50382468d2175deb1b64239d2aa39e3"
+      },
+      {
+        "path": "SkillData/FurinaSalonSolitaire/SurintendanteChevalmarin/hash.json",
+        "sha": "41605abd5b5562466208ff28662feca98b2efcc5"
+      },
+      {
+        "path": "SkillData/HuTaoBooTao/hash.json",
+        "sha": "e36ec9540604d62c77499d5f6d4ac557b5223d55"
+      },
+      {
+        "path": "SkillData/IceSongofBrokenPines/hash.json",
+        "sha": "1a96ce8fe57dc193e155bf2503bdf0347ab3b8e5"
+      },
+      {
+        "path": "SkillData/KachinaTurboTwirly/hash.json",
+        "sha": "52833273434e7efeb2e21a4f376a782e880633d1"
+      },
+      {
+        "path": "SkillData/KavehMehrak/hash.json",
+        "sha": "b933fdae86f935c61cb3ff75da75f6288409e971"
+      },
+      {
+        "path": "SkillData/KiraraBootsCatBoxMask/hash.json",
+        "sha": "766c11f79db64bd281c2ec13264d5e7507b7cf32"
+      },
+      {
+        "path": "SkillData/KiraraCatBox/hash.json",
+        "sha": "bdbedc310ebd2841cf655782356330501aa0f986"
+      },
+      {
+        "path": "SkillData/KleeBombs/KleeBombs/BigBomb/hash.json",
+        "sha": "bb5ecc72a1ad77fc2cb8407b2b7df5976470cb69"
+      },
+      {
+        "path": "SkillData/KleeBombs/KleeBombs/SmallBombBody/hash.json",
+        "sha": "67407cde3860ead06096be557a777ccc592b2372"
+      },
+      {
+        "path": "SkillData/KleeBombs/KleeBombs/SmallBombFlower/hash.json",
+        "sha": "c9e29af1feec66af8ab69c4a7651b1a7eec6850c"
+      },
+      {
+        "path": "SkillData/KleeBombs/KleeBombs/SmallBombStem/hash.json",
+        "sha": "7fb32dbf8cc889e0bcc880c12bb3ef1d3566d908"
+      },
+      {
+        "path": "SkillData/LaylaCelestialDreamsphere/hash.json",
+        "sha": "a582dd85d62670c0c7b052c3a762a372d53c0aa9"
+      },
+      {
+        "path": "SkillData/LumidouceCase/hash.json",
+        "sha": "478fbc826e3fab0d01614c9baf883b3473429aad"
+      },
+      {
+        "path": "SkillData/LyneyHat/hash.json",
+        "sha": "c697aaa9d59c9e41fddbd16491c2ad166efed40f"
+      },
+      {
+        "path": "SkillData/MavuikasBike/hash.json",
+        "sha": "76032cd25ff85072ddf07a6e17b4ac15e0f80eff"
+      },
+      {
+        "path": "SkillData/MoraxLapidis/hash.json",
+        "sha": "176fbbe55f224e458103f86a9715ed5075d33278"
+      },
+      {
+        "path": "SkillData/NaviasQ/hash.json",
+        "sha": "a39f2c202877cc3e433bc3cc4ac72d4904aaea0f"
+      },
+      {
+        "path": "SkillData/Oz/hash.json",
+        "sha": "9e614099d818b5d2a2379be0ee169e7437c8927e"
+      },
+      {
+        "path": "SkillData/TartagliaWaterBlade/hash.json",
+        "sha": "3749e2de426abe76fcc400b4c1c6588472236aea"
+      },
+      {
+        "path": "SkillData/TighnariVijnanaStormheart/hash.json",
+        "sha": "155b8239864a38e8fa8dc42158e093f69550a03d"
+      },
+      {
+        "path": "SkillData/YaoyaoYuegui/YaoyaoYuegui/hash.json",
+        "sha": "b630b7b9546b01491c4fbf6400ce5333b4e55d53"
+      },
+      {
+        "path": "WeaponData/Bows/1Star/HuntersBow/hash.json",
+        "sha": "7e1bf35f3a5af045e09eef257bcfd87fe0fa0ec3"
+      },
+      {
+        "path": "WeaponData/Bows/2Star/SeasonedHuntersBow/hash.json",
+        "sha": "6b36b033c8f48836a50c9190e2ac14c03ebdf523"
+      },
+      {
+        "path": "WeaponData/Bows/3Star/EbonyBow/hash.json",
+        "sha": "b2641820304f42922ca877fd6d9f2888ddb6b62e"
+      },
+      {
+        "path": "WeaponData/Bows/3Star/Messenger/hash.json",
+        "sha": "c10d9cb4d8388f4904a59476c5ee077ea51a1fb1"
+      },
+      {
+        "path": "WeaponData/Bows/3Star/RavenBow/hash.json",
+        "sha": "69585929b85e6b5f031277d30c542dfb686d2870"
+      },
+      {
+        "path": "WeaponData/Bows/3Star/RecurveBow/hash.json",
+        "sha": "3c5a27206945de31f47e8257ae59c74b4abb16fb"
+      },
+      {
+        "path": "WeaponData/Bows/3Star/SharpshootersOath/hash.json",
+        "sha": "de8d3bcf8a0836a6537b9eb56b80a10046154787"
+      },
+      {
+        "path": "WeaponData/Bows/3Star/Slingshot/hash.json",
+        "sha": "14a7ffa2c1afc79c2fd06c615cfd1ebde7c584c6"
+      },
+      {
+        "path": "WeaponData/Bows/4Star/AlleyHunter/hash.json",
+        "sha": "95a16a2b21883094e1e0f66d901ce080d77922d2"
+      },
+      {
+        "path": "WeaponData/Bows/4Star/BlackcliffWarbow/hash.json",
+        "sha": "13352bf06c822393416a6caad0760470b1685c3a"
+      },
+      {
+        "path": "WeaponData/Bows/4Star/Cloudforged/hash.json",
+        "sha": "92fac1341b40c362dcbc2b2265587bd85eb75c33"
+      },
+      {
+        "path": "WeaponData/Bows/4Star/CompoundBow/hash.json",
+        "sha": "67b1b2d7144013926d7839ba083d207bd94763d5"
+      },
+      {
+        "path": "WeaponData/Bows/4Star/EndOfTheLine/hash.json",
+        "sha": "d5e5dd84f3e87109af36307497221364ced8dfee"
+      },
+      {
+        "path": "WeaponData/Bows/4Star/FadingTwilight/hash.json",
+        "sha": "70b3e356c83b8e387304cbf66fbaf3e2e3756a39"
+      },
+      {
+        "path": "WeaponData/Bows/4Star/FavoniusWarbow/hash.json",
+        "sha": "2a4652847d1a42912171baf6fcfa7c700571b38a"
+      },
+      {
+        "path": "WeaponData/Bows/4Star/Hamayumi/hash.json",
+        "sha": "b3ae04a4d1b80336cd739fe083b603532d57a674"
+      },
+      {
+        "path": "WeaponData/Bows/4Star/IbisPiercer/hash.json",
+        "sha": "b5f5106e2e6d5ddfeb79b48421d40efd90de0023"
+      },
+      {
+        "path": "WeaponData/Bows/4Star/KingsSquire/hash.json",
+        "sha": "ea11a42838eed7c3c31ea35ef77cdc958f1a07d4"
+      },
+      {
+        "path": "WeaponData/Bows/4Star/MitternachtsWaltz/hash.json",
+        "sha": "9c6c76e4baeb330e9286bcbb330a8c38d1a4a36d"
+      },
+      {
+        "path": "WeaponData/Bows/4Star/MitternachtWaltz/hash.json",
+        "sha": "1f2df16e50a6fce3854207a275a60de9648f63cd"
+      },
+      {
+        "path": "WeaponData/Bows/4Star/MouunsMoon/hash.json",
+        "sha": "2673c591ab2acaac8ab86d58e620cba27b07f520"
+      },
+      {
+        "path": "WeaponData/Bows/4Star/Predator/hash.json",
+        "sha": "144ab6fed39e290fa6c3517b74b68911a7a679a6"
+      },
+      {
+        "path": "WeaponData/Bows/4Star/PrototypeCrescent/hash.json",
+        "sha": "6154d0275123e52a106694307932cd048cc7045f"
+      },
+      {
+        "path": "WeaponData/Bows/4Star/RoyalBow/hash.json",
+        "sha": "550a7b3cf2835b74d696b559634ec9e11854486c"
+      },
+      {
+        "path": "WeaponData/Bows/4Star/Rust/hash.json",
+        "sha": "dd99b135410800084e5a935a1085749232699c39"
+      },
+      {
+        "path": "WeaponData/Bows/4Star/SacrificialBow/hash.json",
+        "sha": "32465406b2417cf9f129008d2954449e91ef546b"
+      },
+      {
+        "path": "WeaponData/Bows/4Star/TheStringless/hash.json",
+        "sha": "4bda9b4cc24b55b374f676cdb98f005169f25788"
+      },
+      {
+        "path": "WeaponData/Bows/4Star/TheViridescentHunt/hash.json",
+        "sha": "5288971952d8e57065a30d6cbc9cfe829fb078a0"
+      },
+      {
+        "path": "WeaponData/Bows/4Star/WindblumeOde/hash.json",
+        "sha": "481e9128bb96a4f39db98cce4ff52c431d8c74a1"
+      },
+      {
+        "path": "WeaponData/Bows/5Star/AmosBow/hash.json",
+        "sha": "160839fd38cac29ba750a7dd2b848a2a280675aa"
+      },
+      {
+        "path": "WeaponData/Bows/5Star/AquaSimulacra/hash.json",
+        "sha": "e0e5d49288397544e47e043b7cdfa423c292c59a"
+      },
+      {
+        "path": "WeaponData/Bows/5Star/ElegyForTheEnd/hash.json",
+        "sha": "39165fbcb1a9c9809fa127c9206a183d55ee4570"
+      },
+      {
+        "path": "WeaponData/Bows/5Star/HuntersPath/hash.json",
+        "sha": "a3fb7dda08914af7b3a1142eb131686bfeb2b261"
+      },
+      {
+        "path": "WeaponData/Bows/5Star/PolarStar/hash.json",
+        "sha": "42777f1ba613b297d335e23238279f500facdc41"
+      },
+      {
+        "path": "WeaponData/Bows/5Star/SkywardHarp/hash.json",
+        "sha": "f3e78cbf8f844f26d96862e8761b3989efe837a1"
+      },
+      {
+        "path": "WeaponData/Bows/5Star/TheFirstGreatMagic/hash.json",
+        "sha": "245130e3a329da48266ff534e0be9f88da59fc62"
+      },
+      {
+        "path": "WeaponData/Bows/5Star/ThunderingPulse/hash.json",
+        "sha": "8da533804f52948c9bb648211654988dd0c4fdb6"
+      },
+      {
+        "path": "WeaponData/Catalysts/1Star/ApprenticesNotes/hash.json",
+        "sha": "068497ec2b012b92cdbd5624dc5339ab38fa9dfd"
+      },
+      {
+        "path": "WeaponData/Catalysts/2Star/PocketGrimoire/hash.json",
+        "sha": "a94d1683850a13d6b038b2809ed0f540a7b3b29e"
+      },
+      {
+        "path": "WeaponData/Catalysts/3Star/AmberBead/hash.json",
+        "sha": "cc1e5916588692f27005a48c052f57dee37d1809"
+      },
+      {
+        "path": "WeaponData/Catalysts/3Star/EmeraldOrb/hash.json",
+        "sha": "c8096cb94afa84b1e2e20c99539b72545a483750"
+      },
+      {
+        "path": "WeaponData/Catalysts/3Star/MagicGuide/hash.json",
+        "sha": "5c7573ec10a0e3e76c2f1156cb6acd6b32769e75"
+      },
+      {
+        "path": "WeaponData/Catalysts/3Star/OtherworldlyStory/hash.json",
+        "sha": "d295ef39004a3319634e61a7bff5cd544724cc54"
+      },
+      {
+        "path": "WeaponData/Catalysts/3Star/ThrillingTalesOfDragonSlayers/hash.json",
+        "sha": "c63494795ab8e107c94156711cb9fa561fe96c92"
+      },
+      {
+        "path": "WeaponData/Catalysts/3Star/TwinNepherite/hash.json",
+        "sha": "2d81fd851076c9f1265e55d1e09b454e52b835db"
+      },
+      {
+        "path": "WeaponData/Catalysts/3Star/TwinNephrite/hash.json",
+        "sha": "615cd3858ece8fc52eccf06c2370139b471d6079"
+      },
+      {
+        "path": "WeaponData/Catalysts/4Star/AshGravenDrinkingHorn/hash.json",
+        "sha": "0808a119ea4bc685b7f2e099acf644e98a37c535"
+      },
+      {
+        "path": "WeaponData/Catalysts/4Star/BalladOfTheBoundlessBlue/hash.json",
+        "sha": "6534243477d950a49cbf5abe51487bedcf3e9d92"
+      },
+      {
+        "path": "WeaponData/Catalysts/4Star/BlackcliffAgate/hash.json",
+        "sha": "25a23a33f43c5967f8265541599990ee02b47ddc"
+      },
+      {
+        "path": "WeaponData/Catalysts/4Star/DodocoTales/hash.json",
+        "sha": "7279499b742a05af504217736acee03d864a7f57"
+      },
+      {
+        "path": "WeaponData/Catalysts/4Star/EyeOfPerception/hash.json",
+        "sha": "664238ba4fafd9cfe31d515ea78ec46f7c1888bf"
+      },
+      {
+        "path": "WeaponData/Catalysts/4Star/FavoniusCodex/hash.json",
+        "sha": "4eb0b79111636c656b76d0f8c1b4737652deb941"
+      },
+      {
+        "path": "WeaponData/Catalysts/4Star/Frostbearer/hash.json",
+        "sha": "5ba4633d4fa2050831b2ee4931f320542ace9feb"
+      },
+      {
+        "path": "WeaponData/Catalysts/4Star/FruitOfFulfillment/hash.json",
+        "sha": "1a4a2edb82b0bcf01bea4046858906692c340e51"
+      },
+      {
+        "path": "WeaponData/Catalysts/4Star/HakushinRing/hash.json",
+        "sha": "c38e062e385baa7846b71c01e2aa265d7920dfb0"
+      },
+      {
+        "path": "WeaponData/Catalysts/4Star/MappaMare/hash.json",
+        "sha": "f8fc7cc9400abd0bbecdeebdaab6cbf9e798b3c7"
+      },
+      {
+        "path": "WeaponData/Catalysts/4Star/OathswornEye/hash.json",
+        "sha": "279e5b93e082c33c54305a33663421ed93a639de"
+      },
+      {
+        "path": "WeaponData/Catalysts/4Star/PrototypeAmber/hash.json",
+        "sha": "bcbc2c5f316a1b132991823600e61c48fad6f757"
+      },
+      {
+        "path": "WeaponData/Catalysts/4Star/RingOfYaxche/hash.json",
+        "sha": "d92bfcbbd694603dc790dc76cf0d38578684eca5"
+      },
+      {
+        "path": "WeaponData/Catalysts/4Star/RoyalGrimoire/hash.json",
+        "sha": "9fae805282b5f37fd6880993ab3444e0b2195c1d"
+      },
+      {
+        "path": "WeaponData/Catalysts/4Star/SacrificialFragments/hash.json",
+        "sha": "f742410ec3f17d56b5b8b8fbf8a130f21287b669"
+      },
+      {
+        "path": "WeaponData/Catalysts/4Star/SolarPearl/hash.json",
+        "sha": "80ed49b787e7c4f2c839e499d4b6f94a54e76b26"
+      },
+      {
+        "path": "WeaponData/Catalysts/4Star/TheWidsith/hash.json",
+        "sha": "0c5cfd68783b33a7ddb6090bfe98dcba022f0d6e"
+      },
+      {
+        "path": "WeaponData/Catalysts/4Star/WanderingEvenstar/hash.json",
+        "sha": "9688e11118ed63b5042f8afce718d72ef866a998"
+      },
+      {
+        "path": "WeaponData/Catalysts/4Star/WineAndSong/hash.json",
+        "sha": "9c0aec18e02563288314cfb7a70637aa02093c36"
+      },
+      {
+        "path": "WeaponData/Catalysts/5Star/aThousandFloatingDreams/hash.json",
+        "sha": "c3b36659459a7c623a5dba31f139c9a0a69bf2de"
+      },
+      {
+        "path": "WeaponData/Catalysts/5Star/CashflowSupervision/hash.json",
+        "sha": "b13ad141dfa3a8573a5b1c3cdcc7fe6501d637ed"
+      },
+      {
+        "path": "WeaponData/Catalysts/5Star/EverlastingMoonglow/hash.json",
+        "sha": "0b58189b9ae07e1260c9343cd8ed85d817919007"
+      },
+      {
+        "path": "WeaponData/Catalysts/5Star/JadefallsSplendor/hash.json",
+        "sha": "0692e7c26e78c6363830de452e6339e0ac0a0039"
+      },
+      {
+        "path": "WeaponData/Catalysts/5Star/KagurasVerity/hash.json",
+        "sha": "82e6776eee99021b127579a0c2c5ce2d91f7a971"
+      },
+      {
+        "path": "WeaponData/Catalysts/5Star/LostPrayerToTheSacredWinds/hash.json",
+        "sha": "c243d07b72a80ba0b7d627bb8a18f3ba7dcff258"
+      },
+      {
+        "path": "WeaponData/Catalysts/5Star/MemoryOfDust/hash.json",
+        "sha": "c6ea22e82696b46bef7c52c5c765a6ccda978c2c"
+      },
+      {
+        "path": "WeaponData/Catalysts/5Star/SkywardAtlas/hash.json",
+        "sha": "9ba2a5cf48d2a804b0686a2c0cff8b2ab7c2ccbc"
+      },
+      {
+        "path": "WeaponData/Catalysts/5Star/TomeofEternalFlow/hash.json",
+        "sha": "c1f67fe442ef789108f61452c7282eb389ca0842"
+      },
+      {
+        "path": "WeaponData/Catalysts/5Star/Tullaytullah'sRemembrance/hash.json",
+        "sha": "4d5bdd0ec62191af22780d98ce74ee562f19e0b6"
+      },
+      {
+        "path": "WeaponData/Claymores/1Star/WasterGreatsword/hash.json",
+        "sha": "60d90d107cdc486b3e39356f095e1a714e683085"
+      },
+      {
+        "path": "WeaponData/Claymores/2Star/OldMercsPal/hash.json",
+        "sha": "0761248dee0404ecb9f8aa067d1afc8575d7d4aa"
+      },
+      {
+        "path": "WeaponData/Claymores/3Star/BloodtainedGreatsword/hash.json",
+        "sha": "b097f3707de4a68d4e84b75e2ff46e3591bc2f4f"
+      },
+      {
+        "path": "WeaponData/Claymores/3Star/DebateClub/hash.json",
+        "sha": "3b6546f4570524ef9968635afffe7bae19642b79"
+      },
+      {
+        "path": "WeaponData/Claymores/3Star/FerrousShadow/hash.json",
+        "sha": "ce9cf991352436bf2369421256673cdc134469e2"
+      },
+      {
+        "path": "WeaponData/Claymores/3Star/Quartz/hash.json",
+        "sha": "e80e317c52668e0badd532a12914733778b7b721"
+      },
+      {
+        "path": "WeaponData/Claymores/3Star/SkyriderGreatsword/hash.json",
+        "sha": "538617118311594276ad6a2a4b33f5c56111851e"
+      },
+      {
+        "path": "WeaponData/Claymores/3Star/WhiteIronGreatsword/hash.json",
+        "sha": "91e7ede2526b125cea7a4e8ef939f9ebf9398a65"
+      },
+      {
+        "path": "WeaponData/Claymores/4Star/Akuoumaru/hash.json",
+        "sha": "4b43588695179845aebbb80560888243edd282fa"
+      },
+      {
+        "path": "WeaponData/Claymores/4Star/BlackcliffSlasher/hash.json",
+        "sha": "aa518690ab370df31b1b26df844fb67aee21a796"
+      },
+      {
+        "path": "WeaponData/Claymores/4Star/EarthShaker/hash.json",
+        "sha": "022e4b09b54d49d8f0c9383cff9fde5fa1147a9a"
+      },
+      {
+        "path": "WeaponData/Claymores/4Star/FavoniusGreatsword/hash.json",
+        "sha": "b5a56e597998275345f642eb672ab622ba1f2b4b"
+      },
+      {
+        "path": "WeaponData/Claymores/4Star/ForestRegalia/hash.json",
+        "sha": "d9d5ef3c612a373b49edf9a7b0a22ca5604ab0f2"
+      },
+      {
+        "path": "WeaponData/Claymores/4Star/KatsuragikiriNagamasa/hash.json",
+        "sha": "100fdb05c997748fe7c12aeee420f2ebbe1a42c1"
+      },
+      {
+        "path": "WeaponData/Claymores/4Star/LithicBlade/hash.json",
+        "sha": "1a2f0d8a7b123457a01c958632e40c8861137a86"
+      },
+      {
+        "path": "WeaponData/Claymores/4Star/LuxuriousSeaLord/hash.json",
+        "sha": "94c54913537e5adefdd27f413815db9048558c4f"
+      },
+      {
+        "path": "WeaponData/Claymores/4Star/MailedFlower/hash.json",
+        "sha": "0679cc65a6a645f2f2969650b6ef9285e586fff6"
+      },
+      {
+        "path": "WeaponData/Claymores/4Star/MakhairaAquamarine/hash.json",
+        "sha": "e4d35f2f8695dd13faa18e1cc21a511f081cedac"
+      },
+      {
+        "path": "WeaponData/Claymores/4Star/PortablePowerSaw/hash.json",
+        "sha": "3c0d48b88ff7ba47f9922aeab93c91e92916473c"
+      },
+      {
+        "path": "WeaponData/Claymores/4Star/PrototypeArchaic/hash.json",
+        "sha": "f2c0056c39c3fb4b270c78239ed41e8670acd6fc"
+      },
+      {
+        "path": "WeaponData/Claymores/4Star/Rainslasher/hash.json",
+        "sha": "b15f8bf16b9a3ed3321c21c2bb968b42cd70af12"
+      },
+      {
+        "path": "WeaponData/Claymores/4Star/RoyalGreatsword/hash.json",
+        "sha": "67010f7ff163c935bbdabadac5d4147d7cad3f79"
+      },
+      {
+        "path": "WeaponData/Claymores/4Star/SacrificialGreatsword/hash.json",
+        "sha": "63640233a9e4ef9c8551ce5493a6cb884a748fb0"
+      },
+      {
+        "path": "WeaponData/Claymores/4Star/SeaLord/hash.json",
+        "sha": "f05b30fc6bfa8d06696710f475ef09c417218706"
+      },
+      {
+        "path": "WeaponData/Claymores/4Star/SerpentSpine/hash.json",
+        "sha": "3a594c997404cf5883073dc0770ed1ec9a6ecc8c"
+      },
+      {
+        "path": "WeaponData/Claymores/4Star/SnowTombedStarsilver/hash.json",
+        "sha": "ee8e5492fc2ca13697bc20ea0c0636091b58af77"
+      },
+      {
+        "path": "WeaponData/Claymores/4Star/TheBell/hash.json",
+        "sha": "9f6a7a03e251b57c8e78f5f247f96c99a5d7b11b"
+      },
+      {
+        "path": "WeaponData/Claymores/4Star/UltimateOverlordsMegaMagicSword/hash.json",
+        "sha": "efe5678ae137e0d9363eb0d7d99cb49c8a73b159"
+      },
+      {
+        "path": "WeaponData/Claymores/4Star/Whiteblind/hash.json",
+        "sha": "7a2205260e4f172abfbe68535bd61b1c5384b505"
+      },
+      {
+        "path": "WeaponData/Claymores/5Star/BeaconOfTheReedSea/hash.json",
+        "sha": "c33aa7010e62a085994ec11f5413e093190e179e"
+      },
+      {
+        "path": "WeaponData/Claymores/5Star/Redhorn/hash.json",
+        "sha": "267c51d7a5135742040efbfda86e0e187d8b3899"
+      },
+      {
+        "path": "WeaponData/Claymores/5Star/SkywardPride/hash.json",
+        "sha": "f2ea7aa5148c6ed3d9c238cc8f2e257fdc69b15b"
+      },
+      {
+        "path": "WeaponData/Claymores/5Star/SongOfBrokenPines/hash.json",
+        "sha": "b2ec3c55526849179e849b6c8a6304b873f3b0c1"
+      },
+      {
+        "path": "WeaponData/Claymores/5Star/TheUnforged/hash.json",
+        "sha": "cb2f35c8a95b2f07eb19a2b9b7b1a0742ffeb068"
+      },
+      {
+        "path": "WeaponData/Claymores/5Star/Unforged/hash.json",
+        "sha": "a1890f76a0098903934a9824bef782608748fb0b"
+      },
+      {
+        "path": "WeaponData/Claymores/5Star/Verdict/hash.json",
+        "sha": "cad12d06df8bbcda95dd3f85b410b9936c6d8475"
+      },
+      {
+        "path": "WeaponData/Claymores/5Star/WolfsGravestone/hash.json",
+        "sha": "4363c1d3a5e3cb080b2ea5516f26093b32e0d92b"
+      },
+      {
+        "path": "WeaponData/Claymores/NonPlayer/IttoTaurusClaymore/hash.json",
+        "sha": "cb261d17d39e56e52d453882ac73d426dea47a14"
+      },
+      {
+        "path": "WeaponData/Enemies/HilicurlRangerHydroScythe/hash.json",
+        "sha": "a2d6b59bc4ea50436c316d4266c6307738aab908"
+      },
+      {
+        "path": "WeaponData/Enemies/KairagiFierySword/hash.json",
+        "sha": "6ba0d39be7e0d9f3a6daba3ed5999ece78c77a53"
+      },
+      {
+        "path": "WeaponData/Enemies/KairagiThunderSword/hash.json",
+        "sha": "3f1c9020b3aed0d9866984a1fb7262fff09dfc4e"
+      },
+      {
+        "path": "WeaponData/Enemies/LineBreaker/hash.json",
+        "sha": "e9c5d9de00bddc1cdde5c4cf3e64c5b0d0f2d241"
+      },
+      {
+        "path": "WeaponData/Enemies/MitaAxe/hash.json",
+        "sha": "7324dc29d4e7d18da0d078bc02ea23ff138dbf9e"
+      },
+      {
+        "path": "WeaponData/Enemies/PolarStars/hash.json",
+        "sha": "98413a6f302a209d038570f02a1d352acbbf5593"
+      },
+      {
+        "path": "WeaponData/Enemies/RagingTideHarbingers/hash.json",
+        "sha": "51a1e93dc7e243317a0b5fb18e8d16b2d306488d"
+      },
+      {
+        "path": "WeaponData/Enemies/StandardBearer/hash.json",
+        "sha": "f9e2f2129e321078470be9ecca8d7f0b04c41850"
+      },
+      {
+        "path": "WeaponData/Enemies/Windcutter/hash.json",
+        "sha": "fdfd1d78322294ae8dbd1e2c5c1ac551ab12ce8b"
+      },
+      {
+        "path": "WeaponData/Polearms/1Star/BeginnersProtector/hash.json",
+        "sha": "c0e2c9416ac568acb98a8fb92ba023571b353e7d"
+      },
+      {
+        "path": "WeaponData/Polearms/2Star/IronPoint/hash.json",
+        "sha": "0005645f1c4fb022712463c91e990e57a54b7e23"
+      },
+      {
+        "path": "WeaponData/Polearms/3Star/BlackTassel/hash.json",
+        "sha": "0fa8f086808d2c59d06ac5c09d0a98990601691c"
+      },
+      {
+        "path": "WeaponData/Polearms/3Star/Halberd/hash.json",
+        "sha": "437a7dc2d1ee238565fb48749b69f0350b7ff9f4"
+      },
+      {
+        "path": "WeaponData/Polearms/3Star/WhiteTassel/hash.json",
+        "sha": "cf65f3ed21b6ac3fc59a0bdf5eb0a43ff997b147"
+      },
+      {
+        "path": "WeaponData/Polearms/4Star/BlackcliffPole/hash.json",
+        "sha": "0d3fb26185a0b4b4d8dfc0489b5100daf3c00fa1"
+      },
+      {
+        "path": "WeaponData/Polearms/4Star/CrescentPike/hash.json",
+        "sha": "548efb9393885d0021086ea8b107ce34ce10af75"
+      },
+      {
+        "path": "WeaponData/Polearms/4Star/Deathmatch/hash.json",
+        "sha": "9f7da76627b7a3e7611fe15e4b2e414f16c9d5cf"
+      },
+      {
+        "path": "WeaponData/Polearms/4Star/DialoguesOfTheDesertSages/hash.json",
+        "sha": "7008418dc6c965303e88a273ca1ff4a9fe5401c9"
+      },
+      {
+        "path": "WeaponData/Polearms/4Star/DragonsBane/hash.json",
+        "sha": "b0dede1b9199c138f9f12b7981f999ae6e484f3f"
+      },
+      {
+        "path": "WeaponData/Polearms/4Star/DragonspineSpear/hash.json",
+        "sha": "2c9ad0b0de182dea0d7f36bf659a75454e027cb0"
+      },
+      {
+        "path": "WeaponData/Polearms/4Star/FavoniusLance/hash.json",
+        "sha": "cc6bc5a64405e90192c585f61fccf3f5cf7814f9"
+      },
+      {
+        "path": "WeaponData/Polearms/4Star/FootprintOfTheRainbow/hash.json",
+        "sha": "5428b31ea522bfb881cdad141f5ebbd2a6a6bebb"
+      },
+      {
+        "path": "WeaponData/Polearms/4Star/KitainCrossSpear/hash.json",
+        "sha": "5fa2c85c4073b01523dcab7455ca650bd145deab"
+      },
+      {
+        "path": "WeaponData/Polearms/4Star/LithicSpear/hash.json",
+        "sha": "51777b8a98d18db8847d7192acb9d787cb1301d7"
+      },
+      {
+        "path": "WeaponData/Polearms/4Star/MissiveWindspear/hash.json",
+        "sha": "d032933b3e887c27576d25367fbfa35b65406c6f"
+      },
+      {
+        "path": "WeaponData/Polearms/4Star/Moonpiercer/hash.json",
+        "sha": "2ae0254e7965e33a9e7a024ffaf485f44a1adadd"
+      },
+      {
+        "path": "WeaponData/Polearms/4Star/PrototypeStarglitter/hash.json",
+        "sha": "4098cac8d053cdf2931d30b5fd5212af46db9a18"
+      },
+      {
+        "path": "WeaponData/Polearms/4Star/RoyalSpear/hash.json",
+        "sha": "707bf463e10a45de66125ceef8a14a6bba7853d8"
+      },
+      {
+        "path": "WeaponData/Polearms/4Star/TheCatch/hash.json",
+        "sha": "c47a7a288feba58e091a31ba6c2327314cdb1fab"
+      },
+      {
+        "path": "WeaponData/Polearms/4Star/WavebreakersFin/hash.json",
+        "sha": "1a80c749f3460d732ffcb889b9e2b48a17aeb3b4"
+      },
+      {
+        "path": "WeaponData/Polearms/5Star/CalamityQueller/hash.json",
+        "sha": "856336889830957e776bfa7547bb832d8f04af2e"
+      },
+      {
+        "path": "WeaponData/Polearms/5Star/CrimsonMoonsSemblance/hash.json",
+        "sha": "18f28a8f69f09b457025ea74f923d3b9b4cf3e04"
+      },
+      {
+        "path": "WeaponData/Polearms/5Star/CrimsonMoonsSemblanceScythe/hash.json",
+        "sha": "6bb5aed42e0fc9a43aa8fef44dfe87e5a8672d61"
+      },
+      {
+        "path": "WeaponData/Polearms/5Star/EngulfingLightning/hash.json",
+        "sha": "0a871b582b04427b32f80afb37490a62f78be612"
+      },
+      {
+        "path": "WeaponData/Polearms/5Star/JadeWingedSpear/hash.json",
+        "sha": "6b30f4e6ad95201ae9dc9e590f678572310869d4"
+      },
+      {
+        "path": "WeaponData/Polearms/5Star/LumidouceElegy/hash.json",
+        "sha": "9af2d9798b5bbd6112d517e4039bd21e05555b59"
+      },
+      {
+        "path": "WeaponData/Polearms/5Star/PrimordialJadeWingedSpear/hash.json",
+        "sha": "3372fb04ce4e2834f723f14197b44dd292352212"
+      },
+      {
+        "path": "WeaponData/Polearms/5Star/SkywardSpine/hash.json",
+        "sha": "c8de384205b1163b96fd171bd70d3ab8da3991b3"
+      },
+      {
+        "path": "WeaponData/Polearms/5Star/StaffOfHoma/hash.json",
+        "sha": "973558cb1c893997507c40f02fcb6271f689e215"
+      },
+      {
+        "path": "WeaponData/Polearms/5Star/StaffOfTheScarletSands/hash.json",
+        "sha": "b79a36169823fd195a951d2996f0398b1452208e"
+      },
+      {
+        "path": "WeaponData/Polearms/5Star/VortexVanquisher/hash.json",
+        "sha": "b0ab50d66ca458a450066a948dd5b946aa8ffc61"
+      },
+      {
+        "path": "WeaponData/Polearms/NonPlayer/MoraxVortex/hash.json",
+        "sha": "64270e06b235b2779662cb57d59b417365479783"
+      },
+      {
+        "path": "WeaponData/Swords/1Star/DullBlade/hash.json",
+        "sha": "6709e37d6fe5469d8e06437a13867a346bcd5a13"
+      },
+      {
+        "path": "WeaponData/Swords/2Star/SilverSword/hash.json",
+        "sha": "e51343f4a69f8514420ba0a3a584220c5290a553"
+      },
+      {
+        "path": "WeaponData/Swords/3Star/CoolSteel/hash.json",
+        "sha": "c6b1e29de4850a8c89a772b970861b88b7a2d7c7"
+      },
+      {
+        "path": "WeaponData/Swords/3Star/DarkIronSword/hash.json",
+        "sha": "6647645bb6f9886f010af510b9b741d522e3a729"
+      },
+      {
+        "path": "WeaponData/Swords/3Star/FilletBlade/hash.json",
+        "sha": "cc0a4cd26f9fbaa864cfc13dba242c86c7a4e1cc"
+      },
+      {
+        "path": "WeaponData/Swords/3Star/HarbringerOfDawn/hash.json",
+        "sha": "e74ecd4ac72ff0fc59ec846a161cb3bae7c9eab3"
+      },
+      {
+        "path": "WeaponData/Swords/3Star/SkyriderSword/hash.json",
+        "sha": "ef5f145c0867f41f1e0fa0216de96741e2ef1f02"
+      },
+      {
+        "path": "WeaponData/Swords/3Star/TravelersHandySword/hash.json",
+        "sha": "cc38bb5aba2eff07165c0a5b3726dbcaa3c6d75c"
+      },
+      {
+        "path": "WeaponData/Swords/4Star/AlleyFlash/hash.json",
+        "sha": "13ee9e8fbc41fb1e9189a7aa414b346dc6d20915"
+      },
+      {
+        "path": "WeaponData/Swords/4Star/AmenomaKageuchi/hash.json",
+        "sha": "f76153039db539f19fc6a4c883573193bc133b25"
+      },
+      {
+        "path": "WeaponData/Swords/4Star/BrokenIsshinBlade/hash.json",
+        "sha": "bb6ed4082fa6d8bd58de799bb287fca2fbc09c15"
+      },
+      {
+        "path": "WeaponData/Swords/4Star/BtackctiffLongsword/hash.json",
+        "sha": "8c6b4ab4982d579da17efdbe69dd5558f6589487"
+      },
+      {
+        "path": "WeaponData/Swords/4Star/CalamityOfEshu/hash.json",
+        "sha": "c1b19058ce1761a57415d360e8d3ca1bb29e49ef"
+      },
+      {
+        "path": "WeaponData/Swords/4Star/CinnabarSpindle/hash.json",
+        "sha": "7300f28e22302fe6e91de25df5b07f233d581b7b"
+      },
+      {
+        "path": "WeaponData/Swords/4Star/FavoniusSword/hash.json",
+        "sha": "5e4effca3cbc785de0f317b4c08fd403b1be92b3"
+      },
+      {
+        "path": "WeaponData/Swords/4Star/FesteringDesire/hash.json",
+        "sha": "d5929667d3eeea081b9b35063ff22d64a036c582"
+      },
+      {
+        "path": "WeaponData/Swords/4Star/FinaleoftheDeep/hash.json",
+        "sha": "03e6ba3fc18faebf1a87d079da6fd1c81aa356a8"
+      },
+      {
+        "path": "WeaponData/Swords/4Star/FleuveCendreFerryman/hash.json",
+        "sha": "b9da34b7beed034e7aacbffb807ca5f7c2deb69f"
+      },
+      {
+        "path": "WeaponData/Swords/4Star/FluteOfEzpitzal/hash.json",
+        "sha": "4574790f5418501dbcabcdc7afd96f195dd37a95"
+      },
+      {
+        "path": "WeaponData/Swords/4Star/IronSting/hash.json",
+        "sha": "048b480d6c81f111b6c286576b619e4cbe82eb10"
+      },
+      {
+        "path": "WeaponData/Swords/4Star/KagotsurubeIsshin/hash.json",
+        "sha": "9ffb7545b873225870fc7556540d501e66375257"
+      },
+      {
+        "path": "WeaponData/Swords/4Star/LionsRoar/hash.json",
+        "sha": "67bf1c4e6795ff2dec2152be5d6e566bf752209c"
+      },
+      {
+        "path": "WeaponData/Swords/4Star/PrizedIsshinBlade/hash.json",
+        "sha": "5913cf11c75ee493aeaed1d2cee4718f64ee6a7b"
+      },
+      {
+        "path": "WeaponData/Swords/4Star/PrototypeRancour/hash.json",
+        "sha": "32ad9fbd6dcf18a6700758721f9153ff2f2a1300"
+      },
+      {
+        "path": "WeaponData/Swords/4Star/RoyalLongsword/hash.json",
+        "sha": "e2471642880d8d972ca6a2babfdee9e648f4fe3a"
+      },
+      {
+        "path": "WeaponData/Swords/4Star/SacrificialSword/hash.json",
+        "sha": "7a757b3f71b65eaa3d7afc54e05091a399cfabcb"
+      },
+      {
+        "path": "WeaponData/Swords/4Star/SapwoodBlade/hash.json",
+        "sha": "483b3fc29a255d4e3f3454cebe68b2b13263554c"
+      },
+      {
+        "path": "WeaponData/Swords/4Star/SwordOfDescension/hash.json",
+        "sha": "16656d9f23ab22b30d2d10123813b2ffcb9cf66d"
+      },
+      {
+        "path": "WeaponData/Swords/4Star/SwordOfNarzissenkreuz/hash.json",
+        "sha": "ae90ba9e1becb5ae82267c2dad3b6317eb12e03f"
+      },
+      {
+        "path": "WeaponData/Swords/4Star/TheBlackSword/hash.json",
+        "sha": "d10b4e79cfc27f9f13dc46dd92aae3e157e192c0"
+      },
+      {
+        "path": "WeaponData/Swords/4Star/TheDockhandsAssistant/hash.json",
+        "sha": "9f4fea1117234d6763539f22cebdffb56cdd552e"
+      },
+      {
+        "path": "WeaponData/Swords/4Star/TheFlute/hash.json",
+        "sha": "6443b41781bae999be144659a5a2e93d57af7ba6"
+      },
+      {
+        "path": "WeaponData/Swords/4Star/ToukabouShigure/hash.json",
+        "sha": "95cb21db2f2892d147714a6a08489662cee31d34"
+      },
+      {
+        "path": "WeaponData/Swords/4Star/WolfFang/hash.json",
+        "sha": "9e8cd89268812ba07fc0be441bb73d4a4ca2ba2e"
+      },
+      {
+        "path": "WeaponData/Swords/4Star/XiphosMoonlight/hash.json",
+        "sha": "7c6457a44bf89926f8fa33e57d3bb20c44139be3"
+      },
+      {
+        "path": "WeaponData/Swords/5Star/Absolution/hash.json",
+        "sha": "f6421646d247f430495db174021ab5af5111b6cb"
+      },
+      {
+        "path": "WeaponData/Swords/5Star/AquilaFavonia/hash.json",
+        "sha": "9880d9c5e0790c1c69800be347762e05b1d94adc"
+      },
+      {
+        "path": "WeaponData/Swords/5Star/FreedomSworn/hash.json",
+        "sha": "795e63213efd381911b511181ad3d30579fff361"
+      },
+      {
+        "path": "WeaponData/Swords/5Star/HaranGeppakuFutsu/hash.json",
+        "sha": "42a6cf985c4d3d92a8c0a57efc32174c5eee8e75"
+      },
+      {
+        "path": "WeaponData/Swords/5Star/JadeCutter/hash.json",
+        "sha": "5065da6046007ff700fed0b2e794d82bea4493e5"
+      },
+      {
+        "path": "WeaponData/Swords/5Star/KeyOfKhajNisut/hash.json",
+        "sha": "95798032dd7f8ddb3aa4d786b744f1a32acc0ef1"
+      },
+      {
+        "path": "WeaponData/Swords/5Star/LightOfFoliarIncision/hash.json",
+        "sha": "e5aa9d0561b2be09254408f19be027eb1281417e"
+      },
+      {
+        "path": "WeaponData/Swords/5Star/MistsplitterReforged/hash.json",
+        "sha": "b6013650bb9269e54ffebfc2a6a30c4519d889cb"
+      },
+      {
+        "path": "WeaponData/Swords/5Star/SkywardBlade/hash.json",
+        "sha": "91f5428c7421f69bbb4136ff006c54997cf6d95e"
+      },
+      {
+        "path": "WeaponData/Swords/5Star/SplendorOfTranquilWaters/hash.json",
+        "sha": "ecfebf359d0ca51667b5720d2d41c4ec654a5047"
+      },
+      {
+        "path": "WeaponData/Swords/5Star/SummitShaper/hash.json",
+        "sha": "092170e642d1196c03698c2dd400b0952c27ec7b"
+      },
+      {
+        "path": "WeaponData/Swords/5Star/UrakuMisugiri/hash.json",
+        "sha": "da7d04d5dc1ec8fad666ed58bebad1f0538214cb"
+      },
+      {
+        "path": "WeaponData/Swords/NonPlayer/AetherSword/hash.json",
+        "sha": "7ec8eecd011765761ddd3b1046d812b9e48da16b"
+      },
+      {
+        "path": "WeaponData/Swords/NonPlayer/Alhaithamsword/hash.json",
+        "sha": "aa451bec8ecce483645694bb98bde83cb1d917d2"
+      },
+      {
+        "path": "WeaponData/Swords/NonPlayer/Dehya'sFather'sCane/hash.json",
+        "sha": "7b3abe3d828e2618e9f5db2ba196b8b4d200ab39"
+      },
+      {
+        "path": "WeaponData/Swords/NonPlayer/KukiDagger/hash.json",
+        "sha": "5478ce4dd4c89a47acf1e652c841421c7be1d0b8"
+      },
+      {
+        "path": "WeaponData/Swords/NonPlayer/LumineSword/hash.json",
+        "sha": "907fa0b283a7e24deba467bc5e577735c3d804b7"
+      },
+      {
+        "path": "WeaponData/Swords/NonPlayer/RaidenEiSword/hash.json",
+        "sha": "2e66c59ad71311bbaea3c33c7c07923ae1279899"
+      },
+      {
+        "path": "WeaponData/Swords/NonPlayer/RosariaDagger/hash.json",
+        "sha": "ee705f2bec58b15215a87a9f7ce815ac6251d71c"
+      }
+    ]
+  },
+  "srmi": {
+    "repository": "SilentNightSound/SR-Model-Importer-Assets",
+    "commit": "eff6cdf",
+    "files": [
+      {
+        "path": "EnemyData/Hoolay/hash.json",
+        "sha": "9573a7b232e099a9073d81537e8dbe07d72e0a2e"
+      },
+      {
+        "path": "EnemyData/Sam/hash.json",
+        "sha": "00084e3b06b6b93727b6e5544887a313cd0ad203"
+      },
+      {
+        "path": "EnemyData/SilvermaneSoldier/hash.json",
+        "sha": "c278259b9fc0f8346d06d50791f48dc019991e2a"
+      },
+      {
+        "path": "EnemyData/Svarog/hash.json",
+        "sha": "9b84f5a0571b8ca2a54377231cb4d308527ff448"
+      },
+      {
+        "path": "PlayerCharacterData/Acheron/hash.json",
+        "sha": "9aba912a63df93035580e9cb451c290fb6dd88f1"
+      },
+      {
+        "path": "PlayerCharacterData/Aglaea/hash.json",
+        "sha": "a96b687475f5f209760c9de716674f52b6e35f85"
+      },
+      {
+        "path": "PlayerCharacterData/Anaxa/hash.json",
+        "sha": "da60bad1edd643807c98536d1cee636ccb81210a"
+      },
+      {
+        "path": "PlayerCharacterData/Archer/hash.json",
+        "sha": "69d3be2d403cfe010306901a6be523e1219acb04"
+      },
+      {
+        "path": "PlayerCharacterData/Argenti/hash.json",
+        "sha": "a0a43b9231a527bcddb4c7c0ed5f35fd9c0e33ba"
+      },
+      {
+        "path": "PlayerCharacterData/Arlan/hash.json",
+        "sha": "35729dc82671b18b366a77425335f2fdaeee3b18"
+      },
+      {
+        "path": "PlayerCharacterData/Asta/hash.json",
+        "sha": "b9e186c333134753c19d0591018a6082f5d8751e"
+      },
+      {
+        "path": "PlayerCharacterData/Aventurine/hash.json",
+        "sha": "2e9526d7dfc18de0ff75142c3e711e6646681056"
+      },
+      {
+        "path": "PlayerCharacterData/Bailu/hash.json",
+        "sha": "c2455748b2c6d968cdc58de6a14893225767b55d"
+      },
+      {
+        "path": "PlayerCharacterData/BlackSwan/hash.json",
+        "sha": "83e0656c97b081bd9be20b957e7f1c53f9c3c4c1"
+      },
+      {
+        "path": "PlayerCharacterData/Blade/hash.json",
+        "sha": "5273967c7092bab562bf5f057fbc0e010b1e20dd"
+      },
+      {
+        "path": "PlayerCharacterData/Boothill/hash.json",
+        "sha": "0aa7eeef675bf9a8751ea4a405a0104ced5ce82a"
+      },
+      {
+        "path": "PlayerCharacterData/Bronya/hash.json",
+        "sha": "129167b2944046ebb978ee7a6703e98bb5aea341"
+      },
+      {
+        "path": "PlayerCharacterData/CaelusDestruction/hash.json",
+        "sha": "e8630cc3f085e1bb160d8f0b4dad71b166e4f97a"
+      },
+      {
+        "path": "PlayerCharacterData/CaelusHarmony/hash.json",
+        "sha": "fa6934ebe81cc8560e5533852cfcc10a7ef8a6c8"
+      },
+      {
+        "path": "PlayerCharacterData/CaelusPreservation/hash.json",
+        "sha": "e0453314b1b70f09258334b312d8edd75c4d3dd9"
+      },
+      {
+        "path": "PlayerCharacterData/CaelusRemembrance/hash.json",
+        "sha": "e0453314b1b70f09258334b312d8edd75c4d3dd9"
+      },
+      {
+        "path": "PlayerCharacterData/Castorice/hash.json",
+        "sha": "43449d130a8a28139a5a15a9f7f2eeae4c445ea7"
+      },
+      {
+        "path": "PlayerCharacterData/Cerydra/hash.json",
+        "sha": "38099a4617ae3e092f608c31413f27252f486d24"
+      },
+      {
+        "path": "PlayerCharacterData/Cipher/hash.json",
+        "sha": "95c0507ac0e964389efdd310b0eba7925d771815"
+      },
+      {
+        "path": "PlayerCharacterData/Clara/hash.json",
+        "sha": "d9efd19e247500f87161c363358154f25330d001"
+      },
+      {
+        "path": "PlayerCharacterData/Cyrene/hash.json",
+        "sha": "56cd7f9cac79bfc40b87d0b1d6009ce563c1d127"
+      },
+      {
+        "path": "PlayerCharacterData/DanHeng/hash.json",
+        "sha": "5572cc67ae4b94a7b14351a6ed025c1e4e305b35"
+      },
+      {
+        "path": "PlayerCharacterData/DanHengIL/hash.json",
+        "sha": "ece19a86c9f91494aae4ec1eac97c86fbd798f78"
+      },
+      {
+        "path": "PlayerCharacterData/DanHengPT/hash.json",
+        "sha": "03f2a79a8685ff4c2f39bfe74bb666d6695575c4"
+      },
+      {
+        "path": "PlayerCharacterData/DrRatio/hash.json",
+        "sha": "4f593ac20da0fc458ba2c0d3812240f516ecf449"
+      },
+      {
+        "path": "PlayerCharacterData/Evernight/hash.json",
+        "sha": "c62a3a08f37c7b1a8f7cc6efb3f5614c4a65e79b"
+      },
+      {
+        "path": "PlayerCharacterData/Feixiao/hash.json",
+        "sha": "4db8e90f1fd507e3f1eceab4d9fb01274350d02d"
+      },
+      {
+        "path": "PlayerCharacterData/Firefly/hash.json",
+        "sha": "66dba2c2eaab0dac67bba7a89c6313cba51c9557"
+      },
+      {
+        "path": "PlayerCharacterData/FireflySpring/hash.json",
+        "sha": "2b2a0e9801b4796e3c1e035ca71eb94a9ff8c1d5"
+      },
+      {
+        "path": "PlayerCharacterData/Fugue/hash.json",
+        "sha": "0704cadb28b676842e2243c784d4fae12866988d"
+      },
+      {
+        "path": "PlayerCharacterData/FuXuan/hash.json",
+        "sha": "6db70739c932ca7a20066be67f6b9b1b9b382189"
+      },
+      {
+        "path": "PlayerCharacterData/Gallagher/hash.json",
+        "sha": "b4749e7a146c886ac0d6e4a3dd69989c08e928ec"
+      },
+      {
+        "path": "PlayerCharacterData/Gepard/hash.json",
+        "sha": "85251b198d48f55056bacbf441b2118fa87cf02e"
+      },
+      {
+        "path": "PlayerCharacterData/Guinaifen/hash.json",
+        "sha": "6a321e291b841df592d9d2b75524aa39a5719db2"
+      },
+      {
+        "path": "PlayerCharacterData/Hanya/hash.json",
+        "sha": "e1a997e3a666ddf3432357f5d5815c088bf45dfe"
+      },
+      {
+        "path": "PlayerCharacterData/Herta/hash.json",
+        "sha": "c65cfe4f4728c9ef0a416316c9c00d7489bfab7b"
+      },
+      {
+        "path": "PlayerCharacterData/Himeko/hash.json",
+        "sha": "95bba75d643f76ab2f953576b08a739eb1ac5f1e"
+      },
+      {
+        "path": "PlayerCharacterData/Hook/hash.json",
+        "sha": "71793af2bca2c043c5ad9de374bb7f86c609261e"
+      },
+      {
+        "path": "PlayerCharacterData/Huohuo/hash.json",
+        "sha": "92293ac2c4d4f16e7a306f6f8b933adfd8e2ccee"
+      },
+      {
+        "path": "PlayerCharacterData/Hyacine/hash.json",
+        "sha": "21c7f4bcc66a34e94304d96a50ee01c0d0b8e72c"
+      },
+      {
+        "path": "PlayerCharacterData/Hysilens/hash.json",
+        "sha": "da103c8a129051c629229377161508eb32db42c9"
+      },
+      {
+        "path": "PlayerCharacterData/Jade/hash.json",
+        "sha": "e959c8b0e799246df879bf3a5602d99e743266b0"
+      },
+      {
+        "path": "PlayerCharacterData/Jiaoqiu/hash.json",
+        "sha": "215039165d7242b8ddbf13a5b57bdad8cf2848f9"
+      },
+      {
+        "path": "PlayerCharacterData/Jingliu/hash.json",
+        "sha": "0584443e2c696426df89b85fb73df5960ff454a9"
+      },
+      {
+        "path": "PlayerCharacterData/JingYuan/hash.json",
+        "sha": "0e03bc2c818983a2c31edaeecfde217ceed878c1"
+      },
+      {
+        "path": "PlayerCharacterData/Kafka/hash.json",
+        "sha": "e7592fdc56c98be14c9df1b2d79ad74e0af9c2f2"
+      },
+      {
+        "path": "PlayerCharacterData/Lingsha/hash.json",
+        "sha": "6ec454863be3a5aaeb4e3fbcacf4c4088cd63464"
+      },
+      {
+        "path": "PlayerCharacterData/Luka/hash.json",
+        "sha": "b0c6eaf64ea2def27da160456b7c8f921d94623e"
+      },
+      {
+        "path": "PlayerCharacterData/Luocha/hash.json",
+        "sha": "d6b5cb785bbb35863993f630951f6688767c5146"
+      },
+      {
+        "path": "PlayerCharacterData/Lynx/hash.json",
+        "sha": "45c2b5fd2d38e3afcc467a3c6143c10c67a3604f"
+      },
+      {
+        "path": "PlayerCharacterData/March7thHunt/hash.json",
+        "sha": "ea29a4e7c6900a0396c988f2c7d96557dc156b87"
+      },
+      {
+        "path": "PlayerCharacterData/March7thPreservation/hash.json",
+        "sha": "006592a0d99eb10699f885797ad6901c7aedb08a"
+      },
+      {
+        "path": "PlayerCharacterData/March7thPreservationSpring/hash.json",
+        "sha": "8a767f7ffb123b20df0ba3189e4a2cebea6175bb"
+      },
+      {
+        "path": "PlayerCharacterData/Misha/hash.json",
+        "sha": "2b2908071006cb461850a705c97d3eacfb2b260c"
+      },
+      {
+        "path": "PlayerCharacterData/Moze/hash.json",
+        "sha": "fbb58ef8a27cbf5670411e08eb0097a0375a3609"
+      },
+      {
+        "path": "PlayerCharacterData/Mydei/hash.json",
+        "sha": "60c7a8ee8b208b2bad9d29a45a63e16ffa08fbdf"
+      },
+      {
+        "path": "PlayerCharacterData/Natasha/hash.json",
+        "sha": "95cc00c2309315961cb4e4814f001f02f32ae565"
+      },
+      {
+        "path": "PlayerCharacterData/Pela/hash.json",
+        "sha": "8f450e65638a81893dbe88aa4cc69bc78eba4ce0"
+      },
+      {
+        "path": "PlayerCharacterData/Phainon/hash.json",
+        "sha": "b4eaf909dec8feee84605f0a1ccb6a63fb947643"
+      },
+      {
+        "path": "PlayerCharacterData/PhainonKhaslana/hash.json",
+        "sha": "d318fbaf1a3f5c3c02373dce49093014fad68f78"
+      },
+      {
+        "path": "PlayerCharacterData/Qingque/hash.json",
+        "sha": "3fe02f76411429fe4ec8950aa495d971e2fd9cd8"
+      },
+      {
+        "path": "PlayerCharacterData/Rappa/hash.json",
+        "sha": "47c67b829347b71461f2b7d8e85e2a485dc44704"
+      },
+      {
+        "path": "PlayerCharacterData/Robin/hash.json",
+        "sha": "8149f1d21d650576d1dee83f7bd37d1f48bf062c"
+      },
+      {
+        "path": "PlayerCharacterData/RuanMei/hash.json",
+        "sha": "57173ce59593fcea5e370397baffb54718b96809"
+      },
+      {
+        "path": "PlayerCharacterData/Saber/hash.json",
+        "sha": "af0f579e15ea8a12345eea94857e02405f4a3b13"
+      },
+      {
+        "path": "PlayerCharacterData/SAM/hash.json",
+        "sha": "d435ad1556f3f07400c94703ba9e26786747344f"
+      },
+      {
+        "path": "PlayerCharacterData/Sampo/hash.json",
+        "sha": "6cc2ba495e2923dc807127161f2092a286040cb5"
+      },
+      {
+        "path": "PlayerCharacterData/Seele/hash.json",
+        "sha": "1d0b44880590edc862ea5bd7af296d66cf2a14e9"
+      },
+      {
+        "path": "PlayerCharacterData/Serval/hash.json",
+        "sha": "b3a4192e7ad8db3ee4511ae3b325d6058f334859"
+      },
+      {
+        "path": "PlayerCharacterData/SilverWolf/hash.json",
+        "sha": "8df00b6b862670b1f8017ad8f4fd816e9893b28d"
+      },
+      {
+        "path": "PlayerCharacterData/Sparkle/hash.json",
+        "sha": "b40052b41779933d25805a9094950c446eb7b256"
+      },
+      {
+        "path": "PlayerCharacterData/Stelle/hash.json",
+        "sha": "5d4ebe251b1ce1f846bbec2302cdd5e7b4402650"
+      },
+      {
+        "path": "PlayerCharacterData/Sunday/hash.json",
+        "sha": "66a842fc7ec61e32c78a60a1e3f61e33ceab2202"
+      },
+      {
+        "path": "PlayerCharacterData/Sushang/hash.json",
+        "sha": "fe6448cc6a0f470dd7fdac06bb4c676fb87f1c39"
+      },
+      {
+        "path": "PlayerCharacterData/TheDahlia/hash.json",
+        "sha": "8f8c2b99ddd70e672b63152e7a22a9fd20f07f10"
+      },
+      {
+        "path": "PlayerCharacterData/TheHerta/hash.json",
+        "sha": "e24b66bfe2f63ab0c3e11f63d0bd31b724b40e09"
+      },
+      {
+        "path": "PlayerCharacterData/Tingyun/hash.json",
+        "sha": "d0fb39864de85b2b206a28460413ebd9c852d182"
+      },
+      {
+        "path": "PlayerCharacterData/Topaz/hash.json",
+        "sha": "a2699064fe04fd884f8a16d2219c2393ad9fa600"
+      },
+      {
+        "path": "PlayerCharacterData/Tribbie/hash.json",
+        "sha": "ef991737e5c1acac53ea0a8af266026e1db50764"
+      },
+      {
+        "path": "PlayerCharacterData/Welt/hash.json",
+        "sha": "703edfc150595dbae4328eb836cd21adf2754fe4"
+      },
+      {
+        "path": "PlayerCharacterData/Xueyi/hash.json",
+        "sha": "bbabe7d23f45e0b66f63581d9898c17c418de5cb"
+      },
+      {
+        "path": "PlayerCharacterData/Yanqing/hash.json",
+        "sha": "a0636d04ee6445527cc9e2295ff7b0112087d5e2"
+      },
+      {
+        "path": "PlayerCharacterData/Yukong/hash.json",
+        "sha": "ab65de54c1f8cb8374729cf808d8fded3a506af9"
+      },
+      {
+        "path": "PlayerCharacterData/Yunli/hash.json",
+        "sha": "9e7d76a0498f99ea553b7b13d626aa85cce23899"
+      },
+      {
+        "path": "SkillObjData/Evey/hash.json",
+        "sha": "1fafba63867405f7d4ccd17248d9a189923f5414"
+      },
+      {
+        "path": "SkillObjData/Garmentmaker/hash.json",
+        "sha": "d95a230445c8ac3091345d1ceb1e1928da5a520a"
+      },
+      {
+        "path": "SkillObjData/Ica/hash.json",
+        "sha": "a9ae1b56c430e164f39cbbd272c9e65d2add0b86"
+      },
+      {
+        "path": "SkillObjData/Mem/hash.json",
+        "sha": "d35b6e742d8993c2581d2bfcdaddeecf87d4fb08"
+      },
+      {
+        "path": "SkillObjData/Pollux/hash.json",
+        "sha": "66117ee26150c0ed2b0b8b308bf540845a041f6a"
+      }
+    ]
+  },
+  "zzmi": {
+    "repository": "leotorrez/ZZ-Model-Importer-assets",
+    "commit": "e1673e8",
+    "files": [
+      {
+        "path": "PlayerCharacterData/Alice/hash.json",
+        "sha": "ecbe64e0c1df6d761eebb37654cd4a64f4d5b932"
+      },
+      {
+        "path": "PlayerCharacterData/AliceSummer/hash.json",
+        "sha": "a24f6aa4d5a1820818c782d647465364d1c88443"
+      },
+      {
+        "path": "PlayerCharacterData/Anby/hash.json",
+        "sha": "cf00038c3b457444c79b52569fdade153bf4b21e"
+      },
+      {
+        "path": "PlayerCharacterData/Anton/hash.json",
+        "sha": "520c5ad5b308ba227a21bf9ec280e04ba73cce9a"
+      },
+      {
+        "path": "PlayerCharacterData/Aria/hash.json",
+        "sha": "894c1c2de8593dbe67854783c7a98e35a11559f8"
+      },
+      {
+        "path": "PlayerCharacterData/AriaDiscordant/hash.json",
+        "sha": "6d680f4be0eca9969b64d1323d89a9dd99d2c653"
+      },
+      {
+        "path": "PlayerCharacterData/AriaKfc/hash.json",
+        "sha": "6b5917c068fcd1cd5cefa2c140341d135d059388"
+      },
+      {
+        "path": "PlayerCharacterData/AriaRobot/hash.json",
+        "sha": "aa07ec8d0e4ce37b94346417caee455127aed48f"
+      },
+      {
+        "path": "PlayerCharacterData/AriaRobotDiscordant/hash.json",
+        "sha": "b19471005790022f42b08d658d4eabd852235072"
+      },
+      {
+        "path": "PlayerCharacterData/Astra/hash.json",
+        "sha": "052c051dc5701b631c71a671b57c056ba8178fd8"
+      },
+      {
+        "path": "PlayerCharacterData/AstraChandelier/hash.json",
+        "sha": "a403499e31167100acb67fa75655d65866d9fdf9"
+      },
+      {
+        "path": "PlayerCharacterData/Banyue/hash.json",
+        "sha": "8a4314be70df79a186b14b4cf2ae6c57085dc291"
+      },
+      {
+        "path": "PlayerCharacterData/Belle/hash.json",
+        "sha": "ca6376cb3d499d5780ad4141b364734a2098f58d"
+      },
+      {
+        "path": "PlayerCharacterData/BelleBrilliance/hash.json",
+        "sha": "c8eadb963f7dd9d97b914bd2b4d15849a9a4be0a"
+      },
+      {
+        "path": "PlayerCharacterData/BelleSummer/hash.json",
+        "sha": "b58fd78b062b964ab399864ca6391dad6cc2d303"
+      },
+      {
+        "path": "PlayerCharacterData/BelleSunlight/hash.json",
+        "sha": "30ed6a78b41b6dcc15ccda8a6f4997ff14cca955"
+      },
+      {
+        "path": "PlayerCharacterData/Ben/hash.json",
+        "sha": "64ab873f79433c81220cd089c086e91e7bfdab6c"
+      },
+      {
+        "path": "PlayerCharacterData/Billy/hash.json",
+        "sha": "22f25711b5231f7c4d711eeabc862727bb3a9141"
+      },
+      {
+        "path": "PlayerCharacterData/BillyStarlight/hash.json",
+        "sha": "dcea7c764811357a955618520bd50cb041220d56"
+      },
+      {
+        "path": "PlayerCharacterData/Burnice/hash.json",
+        "sha": "8817b77f099b761417c17851b5e10d51f3c6e26a"
+      },
+      {
+        "path": "PlayerCharacterData/Caesar/hash.json",
+        "sha": "f6508ff5872cf9934f2b470ebaa8ea1724c12797"
+      },
+      {
+        "path": "PlayerCharacterData/Cissia/hash.json",
+        "sha": "1e48f614e69d8cfb9eb21efdf17e083bbc494db6"
+      },
+      {
+        "path": "PlayerCharacterData/Claret/hash.json",
+        "sha": "cdbbc41476f61148afcd7a1534fdb70fd99d2dd4"
+      },
+      {
+        "path": "PlayerCharacterData/Corin/hash.json",
+        "sha": "944c022d362258232b2d171896ab9ba7509c573d"
+      },
+      {
+        "path": "PlayerCharacterData/Dialyn/hash.json",
+        "sha": "6dd9b1ff7e6359ff68edf874697911c158ab5aea"
+      },
+      {
+        "path": "PlayerCharacterData/Ellen/hash.json",
+        "sha": "6c1b781658b92ea59ac6ba8ae333cdcd065bbc04"
+      },
+      {
+        "path": "PlayerCharacterData/EllenCampus/hash.json",
+        "sha": "ab7dc45421aa74a6424bdc3984dbe74c5f1e3c2e"
+      },
+      {
+        "path": "PlayerCharacterData/Evelyn/hash.json",
+        "sha": "17363d07639731bb9991bfd16c952d6593826bd6"
+      },
+      {
+        "path": "PlayerCharacterData/Grace/hash.json",
+        "sha": "452f8a82cb10bf45c480c311bd0c00ae29b88b40"
+      },
+      {
+        "path": "PlayerCharacterData/Harumasa/hash.json",
+        "sha": "dac3b9f1b8732b5f8c0e02981cc80c9bda2dce87"
+      },
+      {
+        "path": "PlayerCharacterData/Hugo/hash.json",
+        "sha": "4c78c334cfd463f22d57c5a7b9c86405bb11b464"
+      },
+      {
+        "path": "PlayerCharacterData/Jane/hash.json",
+        "sha": "ae8c5af322128446a9b97c00c96b66991df8b023"
+      },
+      {
+        "path": "PlayerCharacterData/JaneSummer/hash.json",
+        "sha": "c5414b3c601ec373ab85ac9a45df0b3d8d0c14e8"
+      },
+      {
+        "path": "PlayerCharacterData/JuFufu/hash.json",
+        "sha": "71e6c47da4ac049f271536009ef2893e33a57a33"
+      },
+      {
+        "path": "PlayerCharacterData/Koleda/hash.json",
+        "sha": "8ab9954e372498b467a80caf2e69ded9f98a9aa1"
+      },
+      {
+        "path": "PlayerCharacterData/Lighter/hash.json",
+        "sha": "975ecb61630011dee580d51a0297a3281d42579c"
+      },
+      {
+        "path": "PlayerCharacterData/Lucia/hash.json",
+        "sha": "3275fd77729ea9560988330f978d9a373b73be62"
+      },
+      {
+        "path": "PlayerCharacterData/Lucy/hash.json",
+        "sha": "76383598a036d69b5afd7001f86db87334281b9a"
+      },
+      {
+        "path": "PlayerCharacterData/LucySummer/hash.json",
+        "sha": "0eec3896079010071b58dbffd697422c46ba0f9b"
+      },
+      {
+        "path": "PlayerCharacterData/Lycaon/hash.json",
+        "sha": "206a28011a82060e9e1e36e652ca6250672e7d1e"
+      },
+      {
+        "path": "PlayerCharacterData/Manato/hash.json",
+        "sha": "f040d2711912a3786c938201f6e19da208baaca9"
+      },
+      {
+        "path": "PlayerCharacterData/ManatoWhite/hash.json",
+        "sha": "8f6b48b0a70ca3492c4279dc68f64672d6cf3a80"
+      },
+      {
+        "path": "PlayerCharacterData/Miyabi/hash.json",
+        "sha": "b7af4579378d78971e2414403d6c18c3ac8b5be8"
+      },
+      {
+        "path": "PlayerCharacterData/MiyabiBlossom/hash.json",
+        "sha": "222899e34519265dc459fa451d4b0bd04c22bf39"
+      },
+      {
+        "path": "PlayerCharacterData/NangongYu/hash.json",
+        "sha": "279f79d5c0ba47425a301d9f931ff8fc27b1c90a"
+      },
+      {
+        "path": "PlayerCharacterData/NangongYuKfc/hash.json",
+        "sha": "2afdca41085093fffcee61fd98b29b33206b4c68"
+      },
+      {
+        "path": "PlayerCharacterData/NangongYuRapsody/hash.json",
+        "sha": "23927061a528318c01b24ca7c1024de4210423fc"
+      },
+      {
+        "path": "PlayerCharacterData/Nekomata/hash.json",
+        "sha": "7503a53e11ca4b9821fb605f55bf5c23b2d43ea6"
+      },
+      {
+        "path": "PlayerCharacterData/Nicole/hash.json",
+        "sha": "a40e15034c95af4c8a4744f61e1a12e6d99c9e46"
+      },
+      {
+        "path": "PlayerCharacterData/NicoleCutie/hash.json",
+        "sha": "6882d0b1ffd296cfd60beb1bd273079c0a2add23"
+      },
+      {
+        "path": "PlayerCharacterData/Norma/hash.json",
+        "sha": "c017a7d831d880a174c98be4c9907ad2ace3c792"
+      },
+      {
+        "path": "PlayerCharacterData/Orphie/hash.json",
+        "sha": "c54e6b9e7d6f218eed8c853c4f5637bb45868879"
+      },
+      {
+        "path": "PlayerCharacterData/PanYinhu/hash.json",
+        "sha": "74160528f39ab2829abf771f1a6c3b32781cdca0"
+      },
+      {
+        "path": "PlayerCharacterData/PanYinhuJewel/hash.json",
+        "sha": "cd6bcd8419d8126484767b2dee48e3c3dbbe5ff9"
+      },
+      {
+        "path": "PlayerCharacterData/Piper/hash.json",
+        "sha": "eea250f44707577efda57c26d523f375aa607d37"
+      },
+      {
+        "path": "PlayerCharacterData/Promeia/hash.json",
+        "sha": "9aa4491bc83aa15dfc9747e1e8fdafc089445d4e"
+      },
+      {
+        "path": "PlayerCharacterData/Pulchra/hash.json",
+        "sha": "d8150dfbf360f9624c38ba61cc79fbdbda96e4bd"
+      },
+      {
+        "path": "PlayerCharacterData/Pyrois/hash.json",
+        "sha": "57aa43c02a4ba43035e7b2d77d90cda02585151e"
+      },
+      {
+        "path": "PlayerCharacterData/Qingyi/hash.json",
+        "sha": "acffb345c9e4706cd33bb5bc46972ab170a49f74"
+      },
+      {
+        "path": "PlayerCharacterData/Remielle/hash.json",
+        "sha": "0dc6ce71f0038a2eec013c04b4ce35b79c4c9e7d"
+      },
+      {
+        "path": "PlayerCharacterData/RemielleMoonlight/hash.json",
+        "sha": "2a3dbb471386d11e91af6904c75c040a71265c11"
+      },
+      {
+        "path": "PlayerCharacterData/RemielleSummer/hash.json",
+        "sha": "217ecf027e749baa7080800a0ca94000b9fbdacb"
+      },
+      {
+        "path": "PlayerCharacterData/Rina/hash.json",
+        "sha": "7e25e2d1620e58183c45848a1b81998c5d01e7ca"
+      },
+      {
+        "path": "PlayerCharacterData/Seed/hash.json",
+        "sha": "9febc5518010e86282dc42ceaa466c4b18e2ef4a"
+      },
+      {
+        "path": "PlayerCharacterData/Seth/hash.json",
+        "sha": "6a0cee7f1dd9cba79f7f8e2ba9552ec6b213f6b0"
+      },
+      {
+        "path": "PlayerCharacterData/Sigrid/hash.json",
+        "sha": "088af27e7fbbd91d656f7fc6ac2ca77f34568735"
+      },
+      {
+        "path": "PlayerCharacterData/SigridSummer/hash.json",
+        "sha": "c482f1c7513cfe50d145b33bddafcf27056244f6"
+      },
+      {
+        "path": "PlayerCharacterData/Soldier0/hash.json",
+        "sha": "d377edac310d27cb8f24294961cf5473845a3dc9"
+      },
+      {
+        "path": "PlayerCharacterData/Soldier11/hash.json",
+        "sha": "52eb2b5132e6b74d77d4cd26de9c5c75bb97ff76"
+      },
+      {
+        "path": "PlayerCharacterData/Soukaku/hash.json",
+        "sha": "9654551c14574486bb35d579277d9ce68f44ea2a"
+      },
+      {
+        "path": "PlayerCharacterData/Sunna/hash.json",
+        "sha": "d4c4897f9beafbb5cd78f24bf7be1dbb971825c3"
+      },
+      {
+        "path": "PlayerCharacterData/SunnaKfc/hash.json",
+        "sha": "5067b0e8b8e77f8d3ec69327eeb566ce1f109331"
+      },
+      {
+        "path": "PlayerCharacterData/SunnaMaid/hash.json",
+        "sha": "8da2c684ede472a4dd59ed13157c1914230fcc1a"
+      },
+      {
+        "path": "PlayerCharacterData/Trigger/hash.json",
+        "sha": "ac7cd87a7546ff50ce2fd8fbf84cec3c355751d8"
+      },
+      {
+        "path": "PlayerCharacterData/Velina/hash.json",
+        "sha": "3df90b561ac632c225c1c3349b30ca2942754d67"
+      },
+      {
+        "path": "PlayerCharacterData/VelinaLeisure/hash.json",
+        "sha": "39e948dd3088757346f147455e8409478d88ec09"
+      },
+      {
+        "path": "PlayerCharacterData/Vivian/hash.json",
+        "sha": "f8627c7159c70a2ddb718f2171add13174246261"
+      },
+      {
+        "path": "PlayerCharacterData/VivianSummer/hash.json",
+        "sha": "87770ef0394788ceed3da212de1511189c6db462"
+      },
+      {
+        "path": "PlayerCharacterData/Wise/hash.json",
+        "sha": "658116a475b7662900d293549c2b002d963f64cd"
+      },
+      {
+        "path": "PlayerCharacterData/WiseCrane/hash.json",
+        "sha": "82bc0c7dc18b568c4e0ef53f9c8b7c4df1793815"
+      },
+      {
+        "path": "PlayerCharacterData/WiseSkies/hash.json",
+        "sha": "10c2a4fe91c7fe9492a0f33cdf6398b71f705713"
+      },
+      {
+        "path": "PlayerCharacterData/WiseSummer/hash.json",
+        "sha": "768bcc2f55d06e28ba64e6bccbbd87c468a46fa5"
+      },
+      {
+        "path": "PlayerCharacterData/Yanagi/hash.json",
+        "sha": "93584a161420938fc2797bc58f54a9b8582d564b"
+      },
+      {
+        "path": "PlayerCharacterData/YeShunguang/hash.json",
+        "sha": "785e7ac4937b1078b71328021181d98fbe4af594"
+      },
+      {
+        "path": "PlayerCharacterData/YeShunguangDawnlight/hash.json",
+        "sha": "a234cd784f14f41c72f078a43f7474ea50f0ebb7"
+      },
+      {
+        "path": "PlayerCharacterData/Yidhari/hash.json",
+        "sha": "d17ebd7a48da2e57bd67a62bd9b9fe00a8a153be"
+      },
+      {
+        "path": "PlayerCharacterData/Yixuan/hash.json",
+        "sha": "a0c8dabd5230d233de85f6e20b9dee2295874193"
+      },
+      {
+        "path": "PlayerCharacterData/YixuanTrailsOfInk/hash.json",
+        "sha": "0774f593b7f92a09fdf937d9a0db8987b367a06c"
+      },
+      {
+        "path": "PlayerCharacterData/Yuzuha/hash.json",
+        "sha": "cb86e4358c56c8e442883c00d3dcff72390c0163"
+      },
+      {
+        "path": "PlayerCharacterData/YuzuhaSummer/hash.json",
+        "sha": "2b5bbfdff35bc7ad43cd75f12f66a1c6f720ec51"
+      },
+      {
+        "path": "PlayerCharacterData/Zhao/hash.json",
+        "sha": "a6d92ec36e0d61757e78a5f28d61f85e8a47912b"
+      },
+      {
+        "path": "PlayerCharacterData/ZhuYuan/hash.json",
+        "sha": "2d4c33f379d1db3cbd605438c62c3b99f08963d2"
+      }
+    ]
+  },
+  "wwmi": {
+    "repository": "SpectrumQT/WWMI-Assets",
+    "commit": "eff456b",
+    "files": [
+      {
+        "path": "MiscellaneousData/BrantCompass/Metadata.json",
+        "sha": "f9d77cb3afeffad08f73ba918342f5a916745a0c"
+      },
+      {
+        "path": "MiscellaneousData/BrantCompass/TextureUsage.json",
+        "sha": "c8783a84a4603978066999e4f25e0d6815a03212"
+      },
+      {
+        "path": "MiscellaneousData/CantarellaUmbrella/Metadata.json",
+        "sha": "b5c0ddd65580d88728ab269d62c50fbc66f289fd"
+      },
+      {
+        "path": "MiscellaneousData/CantarellaUmbrella/TextureUsage.json",
+        "sha": "3f7889f2e8eef8192d1bf1d7a57da8e5126d866a"
+      },
+      {
+        "path": "MiscellaneousData/CarlottaCrystall/Metadata.json",
+        "sha": "71acea15de44492a80e6ef9201af712f23b785c6"
+      },
+      {
+        "path": "MiscellaneousData/CarlottaCrystall/TextureUsage.json",
+        "sha": "5d214c852c03395dcf398ebee8fe9bf57b907e09"
+      },
+      {
+        "path": "MiscellaneousData/CarlottaCrystallShards/Metadata.json",
+        "sha": "9e5e747d0878c722e16d7e82e08a7eb265a0888c"
+      },
+      {
+        "path": "MiscellaneousData/CarlottaCrystallShards/TextureUsage.json",
+        "sha": "7651b3f4c1847138f98b311d5082f12d83ebaa46"
+      },
+      {
+        "path": "MiscellaneousData/EncorePuppet/Metadata.json",
+        "sha": "922ad42ea68e50397d65b3fb3dbc4b3e8fc6b26e"
+      },
+      {
+        "path": "MiscellaneousData/EncorePuppet/TextureUsage.json",
+        "sha": "f530ef4febe6eb6d13a387252162f20fa9a271a8"
+      },
+      {
+        "path": "MiscellaneousData/GalbrenaBlakeBloom/Metadata.json",
+        "sha": "1e08c676d49566b2ed6b2482ed801effd7660c94"
+      },
+      {
+        "path": "MiscellaneousData/GalbrenaBlakeBloom/TextureUsage.json",
+        "sha": "fb6c346883e47b96d2e92e3942c00331f233ff8b"
+      },
+      {
+        "path": "MiscellaneousData/GalbrenaSpirit/Metadata.json",
+        "sha": "fcd15f5e139100a2f95ce9351f405b077750b935"
+      },
+      {
+        "path": "MiscellaneousData/GalbrenaSpirit/TextureUsage.json",
+        "sha": "6ed4ab61c580abc90843f0160a4f4285b4f2d82c"
+      },
+      {
+        "path": "MiscellaneousData/LumiPuppet/Metadata.json",
+        "sha": "4f43b1323615e13a8e64535a142a78b9383f16da"
+      },
+      {
+        "path": "MiscellaneousData/LumiPuppet/TextureUsage.json",
+        "sha": "9b8cce8f723313e718efa0e9059fd9a1efb1c423"
+      },
+      {
+        "path": "MiscellaneousData/RocciaSupplyChest/Metadata.json",
+        "sha": "61af54e93a3295a55b17503bbb6adcc41905e7a4"
+      },
+      {
+        "path": "MiscellaneousData/RocciaSupplyChest/TextureUsage.json",
+        "sha": "ca36c5c05720f27062ed472302475e9e0d8d6d20"
+      },
+      {
+        "path": "MiscellaneousData/RoverEchoTerminal/Metadata.json",
+        "sha": "75f1524dcbf5b197ef4ffe8306f2cd65cc6e107e"
+      },
+      {
+        "path": "MiscellaneousData/RoverEchoTerminal/TextureUsage.json",
+        "sha": "e5d40f094d55f27d93872e76004a5798a85afc4d"
+      },
+      {
+        "path": "MiscellaneousData/RoverMask/Metadata.json",
+        "sha": "86dcaabe4fecf241bd3a8922e07350b394b3f58c"
+      },
+      {
+        "path": "MiscellaneousData/RoverMask/TextureUsage.json",
+        "sha": "9a0ec3a2763e2016a5083f900fbfcc4995cff964"
+      },
+      {
+        "path": "MiscellaneousData/ShorekeeperButterfly/Metadata.json",
+        "sha": "4e15428466b0aac41196a35b64e68afebd656510"
+      },
+      {
+        "path": "MiscellaneousData/ShorekeeperButterfly/TextureUsage.json",
+        "sha": "3841e38b3f55e9338a41b3b0e23d862b6719500a"
+      },
+      {
+        "path": "PlayerCharacterData/Aalto/Metadata.json",
+        "sha": "dac71b34a210e03a72fc6803425d720079448f83"
+      },
+      {
+        "path": "PlayerCharacterData/Aalto/TextureUsage.json",
+        "sha": "1f06f6c3949a378f6417b699550b968253c47d95"
+      },
+      {
+        "path": "PlayerCharacterData/Augusta/Metadata.json",
+        "sha": "b76bd2b9c48732e5e63360a543d3b0257e7c5a55"
+      },
+      {
+        "path": "PlayerCharacterData/Augusta/TextureUsage.json",
+        "sha": "66c1121028d84247f594f37dad785979f1bca49e"
+      },
+      {
+        "path": "PlayerCharacterData/AugustaHelm/Metadata.json",
+        "sha": "dd0441411b13b7b7c1021d52dfe83ebf6a90d440"
+      },
+      {
+        "path": "PlayerCharacterData/AugustaHelm/TextureUsage.json",
+        "sha": "bf1a6c8fd1e27015d3f8bef6dee16806eec2dd3f"
+      },
+      {
+        "path": "PlayerCharacterData/Baizhi/Metadata.json",
+        "sha": "44831f29c7ca1804ab4fd257b1850d3237b80997"
+      },
+      {
+        "path": "PlayerCharacterData/Baizhi/TextureUsage.json",
+        "sha": "02130de7f43bdd4e79e090d6de18f166ff748152"
+      },
+      {
+        "path": "PlayerCharacterData/Brant/Metadata.json",
+        "sha": "23e2d6343128703c7d3d6a3606ae2e5ca1e9c4a1"
+      },
+      {
+        "path": "PlayerCharacterData/Brant/TextureUsage.json",
+        "sha": "76bc0e0ac2bc3f026a85a5edc530ca5462ba2ece"
+      },
+      {
+        "path": "PlayerCharacterData/CalcharoBody/Metadata.json",
+        "sha": "1d10528c03add94ec75fd5740c8bbcd11646ac21"
+      },
+      {
+        "path": "PlayerCharacterData/CalcharoBody/TextureUsage.json",
+        "sha": "7a1d946fa5003146c8fe3846e019d9052c776249"
+      },
+      {
+        "path": "PlayerCharacterData/CalcharoTorso/Metadata.json",
+        "sha": "f4438fb091806e61d2abe9f472bef6880e6cde77"
+      },
+      {
+        "path": "PlayerCharacterData/CalcharoTorso/TextureUsage.json",
+        "sha": "d0788b4b725e342b7452ee8ac3da76471a4a92b4"
+      },
+      {
+        "path": "PlayerCharacterData/Camellya/Metadata.json",
+        "sha": "13b36f063eebc5fe72389c28ae5af4c11b55498c"
+      },
+      {
+        "path": "PlayerCharacterData/Camellya/TextureUsage.json",
+        "sha": "40c33d43e3ba14dae7de03a99b7a1a9a4c8ee8d7"
+      },
+      {
+        "path": "PlayerCharacterData/Cantarella/Metadata.json",
+        "sha": "9dc5fa3fbbabe0a2a058f69982454eb6448cf219"
+      },
+      {
+        "path": "PlayerCharacterData/Cantarella/TextureUsage.json",
+        "sha": "a94c1795180ef6cac522e3c2d6dd7c9a2f4083d5"
+      },
+      {
+        "path": "PlayerCharacterData/CarlottaBody/Metadata.json",
+        "sha": "a9cc979a02d1499066ef30ab3f022bd188b65dab"
+      },
+      {
+        "path": "PlayerCharacterData/CarlottaBody/TextureUsage.json",
+        "sha": "f084b0107ad78d0b17d6b4307f588c01ce132e57"
+      },
+      {
+        "path": "PlayerCharacterData/CarlottaHairCrystal/Metadata.json",
+        "sha": "3e921841ba3d5c1b2ede8487cecde6c5ea867dcf"
+      },
+      {
+        "path": "PlayerCharacterData/CarlottaHairCrystal/TextureUsage.json",
+        "sha": "cd4b70ef426dbd6f19ff240076485f27bba5dfba"
+      },
+      {
+        "path": "PlayerCharacterData/CarlottaHairNormal/Metadata.json",
+        "sha": "ebdf1bf23ba8965253fb4f61cd271d7e787262f1"
+      },
+      {
+        "path": "PlayerCharacterData/CarlottaHairNormal/TextureUsage.json",
+        "sha": "a20268e01f6dab602a974ede1a99750b4e4c325b"
+      },
+      {
+        "path": "PlayerCharacterData/CarlottaSkin1Body/Metadata.json",
+        "sha": "c121343190e9c8d17ea07e19b597e029823e5a4f"
+      },
+      {
+        "path": "PlayerCharacterData/CarlottaSkin1Body/TextureUsage.json",
+        "sha": "a50b173348cf5b7dc073c13de05c636ad51a405f"
+      },
+      {
+        "path": "PlayerCharacterData/CarlottaSkin1HairNormal/Metadata.json",
+        "sha": "283a0006e04384d8ccccbbc16832dc350e27422f"
+      },
+      {
+        "path": "PlayerCharacterData/CarlottaSkin1HairNormal/TextureUsage.json",
+        "sha": "e8d41cc135db6d564af34adeff29dd5e56beb321"
+      },
+      {
+        "path": "PlayerCharacterData/Cartethyia/Metadata.json",
+        "sha": "411115188f9f9c0edecd720f4eb05dfb08e9e644"
+      },
+      {
+        "path": "PlayerCharacterData/Cartethyia/TextureUsage.json",
+        "sha": "de9dfe95940bcf43f5f30cd7f4c274becfade48c"
+      },
+      {
+        "path": "PlayerCharacterData/CartethyiaFleurdelys/Metadata.json",
+        "sha": "0175484fba9fe2ba15f6b4546222d9af09a55787"
+      },
+      {
+        "path": "PlayerCharacterData/CartethyiaFleurdelys/TextureUsage.json",
+        "sha": "7a176945061816c056c55a70404681eac368ae3b"
+      },
+      {
+        "path": "PlayerCharacterData/Changli/Metadata.json",
+        "sha": "af2907b68a4791f4245331f47fcaddca0dbfed69"
+      },
+      {
+        "path": "PlayerCharacterData/Changli/TextureUsage.json",
+        "sha": "a8fd3d74ee5ea1b451ddc2db66770cc7b4a7b13c"
+      },
+      {
+        "path": "PlayerCharacterData/ChangliSkin1/Metadata.json",
+        "sha": "23399f2d5a536dbef4741c9500ab63b7eed074f6"
+      },
+      {
+        "path": "PlayerCharacterData/ChangliSkin1/TextureUsage.json",
+        "sha": "bec837e857c337a1ab23d488e6cedb3342143c6f"
+      },
+      {
+        "path": "PlayerCharacterData/Chixia/Metadata.json",
+        "sha": "bbea519d9071774ad04cbf890cf834c14683783b"
+      },
+      {
+        "path": "PlayerCharacterData/Chixia/TextureUsage.json",
+        "sha": "3e1076005706370e681c984d12728df67ba9399c"
+      },
+      {
+        "path": "PlayerCharacterData/Ciaccona/Metadata.json",
+        "sha": "cd9812f81b95014cc645959cca67713c40a015ed"
+      },
+      {
+        "path": "PlayerCharacterData/Ciaccona/TextureUsage.json",
+        "sha": "9311e97adb74ddc70064869d72ed366eeab4d5de"
+      },
+      {
+        "path": "PlayerCharacterData/Danjin/Metadata.json",
+        "sha": "d95c606f9812e43f8cf6b4beeb03e0329cfab94a"
+      },
+      {
+        "path": "PlayerCharacterData/Danjin/TextureUsage.json",
+        "sha": "07feabddcd07fe1f20d4e8fc16183ecb398259f7"
+      },
+      {
+        "path": "PlayerCharacterData/Encore/Metadata.json",
+        "sha": "c26067871e394c03906bb466362527daf5a874cf"
+      },
+      {
+        "path": "PlayerCharacterData/Encore/TextureUsage.json",
+        "sha": "2acc8e358edc006d0b48ee67d0680fb0059d2982"
+      },
+      {
+        "path": "PlayerCharacterData/Galbrena/Metadata.json",
+        "sha": "749161ada8079a763397ab04df4820f190e7df0c"
+      },
+      {
+        "path": "PlayerCharacterData/Galbrena/TextureUsage.json",
+        "sha": "39bd77acca3e22b46a9f13fbc01c457d80e5abf2"
+      },
+      {
+        "path": "PlayerCharacterData/Iuno/Metadata.json",
+        "sha": "e4dcf544be67aee6264c192ffeb7a913026aeca0"
+      },
+      {
+        "path": "PlayerCharacterData/Iuno/TextureUsage.json",
+        "sha": "a1a1cd7ab6e0ea0bfc9a76039f22cf90085c4e72"
+      },
+      {
+        "path": "PlayerCharacterData/Jianxin/Metadata.json",
+        "sha": "e03501ef4de5b81b08b609def5121abf92ca854d"
+      },
+      {
+        "path": "PlayerCharacterData/Jianxin/TextureUsage.json",
+        "sha": "d9b6641395e464caa7bf4c7d702a6f38207c7fb2"
+      },
+      {
+        "path": "PlayerCharacterData/Jinshi/Metadata.json",
+        "sha": "75243e512a7aa739896c1c574c2543c709a310c6"
+      },
+      {
+        "path": "PlayerCharacterData/Jinshi/TextureUsage.json",
+        "sha": "873d74b522893ee17fe38d5afc6f8ac24176fde5"
+      },
+      {
+        "path": "PlayerCharacterData/JinshiSkin1/Metadata.json",
+        "sha": "c23cf6bcb55430a74ce6cbeff9a9737889a0f698"
+      },
+      {
+        "path": "PlayerCharacterData/JinshiSkin1/TextureUsage.json",
+        "sha": "bd89d42b00a0ccc9b3217cd119b3359f9b9bf02e"
+      },
+      {
+        "path": "PlayerCharacterData/Jiyan/Metadata.json",
+        "sha": "c0c10f8cf8185f3faa00066c38db6083655e8b13"
+      },
+      {
+        "path": "PlayerCharacterData/Jiyan/TextureUsage.json",
+        "sha": "d019fb3ab8f8e215611bc071a10bb4a4a1e3adbe"
+      },
+      {
+        "path": "PlayerCharacterData/Lingyang/Metadata.json",
+        "sha": "871bd618d53e0006d65075916c7fb5111db27b45"
+      },
+      {
+        "path": "PlayerCharacterData/Lingyang/TextureUsage.json",
+        "sha": "dcbaad90d48b1450d9d482f8d23854092775e27e"
+      },
+      {
+        "path": "PlayerCharacterData/Lumi/Metadata.json",
+        "sha": "ae47270377bd3c1caa09d8c5f9a8f614fd6e7ed5"
+      },
+      {
+        "path": "PlayerCharacterData/Lumi/TextureUsage.json",
+        "sha": "6f527a94bafa16c905f0bff49d1e4192454e6b22"
+      },
+      {
+        "path": "PlayerCharacterData/LupaBody/Metadata.json",
+        "sha": "8287a438343d0b7452bb47356964300c16faac47"
+      },
+      {
+        "path": "PlayerCharacterData/LupaBody/TextureUsage.json",
+        "sha": "1d4d6169e450d5119c1bec75090a8c0d9835e600"
+      },
+      {
+        "path": "PlayerCharacterData/LupaTail/Metadata.json",
+        "sha": "bdc454ae066df6853135da6fc32fd0f2604b7900"
+      },
+      {
+        "path": "PlayerCharacterData/LupaTail/TextureUsage.json",
+        "sha": "8ef68d830aafe725fce01c35b63b393f11614a9c"
+      },
+      {
+        "path": "PlayerCharacterData/Mortefi/Metadata.json",
+        "sha": "63cabe080e973264a4aff809777a522acff61d4a"
+      },
+      {
+        "path": "PlayerCharacterData/Mortefi/TextureUsage.json",
+        "sha": "1205088aa91a19f05a4ff75dc33873efad8b3e0e"
+      },
+      {
+        "path": "PlayerCharacterData/Phoebe/Metadata.json",
+        "sha": "73a9262382792d3aefc42dd6501ce16cfdd6a32d"
+      },
+      {
+        "path": "PlayerCharacterData/Phoebe/TextureUsage.json",
+        "sha": "3eeeeda4887bdccbb354c6ba97da2952f50986e9"
+      },
+      {
+        "path": "PlayerCharacterData/Phrolova/Metadata.json",
+        "sha": "561bc326be2283accd5dbbed1a64fdf7e721bd6c"
+      },
+      {
+        "path": "PlayerCharacterData/Phrolova/TextureUsage.json",
+        "sha": "8b7f4b7e62674cb767eb1ede12aeaa8e98057549"
+      },
+      {
+        "path": "PlayerCharacterData/Roccia/Metadata.json",
+        "sha": "c997e8fdc3541ca0ba4c43473a957d9ccd0db410"
+      },
+      {
+        "path": "PlayerCharacterData/Roccia/TextureUsage.json",
+        "sha": "5af6ba8360a9fa31e5b9d6ac90ebb42014c1e0d0"
+      },
+      {
+        "path": "PlayerCharacterData/RoverFemale/Metadata.json",
+        "sha": "87e9fa923418a8ca6bd34dc6cc2c7a11a48cb485"
+      },
+      {
+        "path": "PlayerCharacterData/RoverFemale/TextureUsage.json",
+        "sha": "5893375481454f45f89b2ba6d83ddd469ee9ee89"
+      },
+      {
+        "path": "PlayerCharacterData/RoverMale/Metadata.json",
+        "sha": "fb242a402f47a4d025a7c37b8d8712ac07261287"
+      },
+      {
+        "path": "PlayerCharacterData/RoverMale/TextureUsage.json",
+        "sha": "95b4b2f7b0c2c394bae6edeea5c8ad7ad6b3f0cc"
+      },
+      {
+        "path": "PlayerCharacterData/Sanhua/Metadata.json",
+        "sha": "854704236ff963fa26d3260290e2ab1d89f01ff3"
+      },
+      {
+        "path": "PlayerCharacterData/Sanhua/TextureUsage.json",
+        "sha": "a5c3142ee60c5b8fca96683bb936ea0193e16396"
+      },
+      {
+        "path": "PlayerCharacterData/SanhuaSkin1/Metadata.json",
+        "sha": "95efa28cb624dec1dc60b6e493f4a3ea9286a336"
+      },
+      {
+        "path": "PlayerCharacterData/SanhuaSkin1/TextureUsage.json",
+        "sha": "9d950d633a3e49f0a88310595d6ba7c8341175df"
+      },
+      {
+        "path": "PlayerCharacterData/Shorekeeper/Metadata.json",
+        "sha": "f2b299a925ea4507e45720bef6f5b31fdcf3f7ce"
+      },
+      {
+        "path": "PlayerCharacterData/Shorekeeper/TextureUsage.json",
+        "sha": "4cca3864447e8d09228641fceadfe945d16c937f"
+      },
+      {
+        "path": "PlayerCharacterData/Taoqi/Metadata.json",
+        "sha": "f5ed832656b191f5edddd9a1f0428d90a58b2863"
+      },
+      {
+        "path": "PlayerCharacterData/Taoqi/TextureUsage.json",
+        "sha": "5b010f6211c5303baa67ebc05ed8f18c6123ec78"
+      },
+      {
+        "path": "PlayerCharacterData/Verina/Metadata.json",
+        "sha": "92cbe5d8ee25d10300ed1fabbf6d8f7cebd6d26f"
+      },
+      {
+        "path": "PlayerCharacterData/Verina/TextureUsage.json",
+        "sha": "b9038c0d08ae994853417848b2ba9d045284d9c2"
+      },
+      {
+        "path": "PlayerCharacterData/XiangliYao/Metadata.json",
+        "sha": "d4584095ea1244dafe848da1ba2d5bff9a75cbc0"
+      },
+      {
+        "path": "PlayerCharacterData/XiangliYao/TextureUsage.json",
+        "sha": "21cd2acd73836f55b350be125a03d95a51257e4d"
+      },
+      {
+        "path": "PlayerCharacterData/Yangyang/Metadata.json",
+        "sha": "3c93ef6fbaa1aab7465c771b3a2b9987428ae2a0"
+      },
+      {
+        "path": "PlayerCharacterData/Yangyang/TextureUsage.json",
+        "sha": "9ebaae241ff479d6b2e5e085896ccd9930e0f07f"
+      },
+      {
+        "path": "PlayerCharacterData/Yinlin/Metadata.json",
+        "sha": "3f146a3b5928184bdb50dba7a184ae848ec1290e"
+      },
+      {
+        "path": "PlayerCharacterData/Yinlin/TextureUsage.json",
+        "sha": "1dd441875fb1f8176d7ed70b1eb008d2fda5dc4c"
+      },
+      {
+        "path": "PlayerCharacterData/Youhu/Metadata.json",
+        "sha": "a9d5115e323ce796de664343c6b876bb5f45209b"
+      },
+      {
+        "path": "PlayerCharacterData/Youhu/TextureUsage.json",
+        "sha": "0764ab7c4123eba1491c9fdd2acc154bec746e7f"
+      },
+      {
+        "path": "PlayerCharacterData/Yuanwu/Metadata.json",
+        "sha": "5c87f2aa8d3bca69d6a1d471bfbfb71f9935941c"
+      },
+      {
+        "path": "PlayerCharacterData/Yuanwu/TextureUsage.json",
+        "sha": "66a09463410ba8ba23b32911221a9910178f0029"
+      },
+      {
+        "path": "PlayerCharacterData/ZaniArchive/Metadata.json",
+        "sha": "f9881d3d5a1706f13a277727bb05c4b6af1573ce"
+      },
+      {
+        "path": "PlayerCharacterData/ZaniArchive/TextureUsage.json",
+        "sha": "35a61b3c1bc5bd254ed1f7ad22dee95ec40c588e"
+      },
+      {
+        "path": "PlayerCharacterData/Zhezhi/Metadata.json",
+        "sha": "8ba9d47c384031ea029a4c41c10cd4e6db86b7c9"
+      },
+      {
+        "path": "PlayerCharacterData/Zhezhi/TextureUsage.json",
+        "sha": "f2041884dca9f611c0f5fc0bfaae6e9543cb4f00"
+      },
+      {
+        "path": "WeaponData/AugustaSword/Metadata.json",
+        "sha": "69d693b42502ba961e6f9d59a0092131550d4b80"
+      },
+      {
+        "path": "WeaponData/AugustaSword/TextureUsage.json",
+        "sha": "f913c9d644696dfd36ecfddcfb95e41a875b9473"
+      },
+      {
+        "path": "WeaponData/CartethyiaLiberationSword/Metadata.json",
+        "sha": "af67b81a8162517fbf55c50159f7e02da0020e66"
+      },
+      {
+        "path": "WeaponData/CartethyiaLiberationSword/TextureUsage.json",
+        "sha": "78fe1180f2c91258478f2bfdcec9a7995ef39d08"
+      },
+      {
+        "path": "WeaponData/CiacconaStaff/Metadata.json",
+        "sha": "740cf6cf94da1969ab0826e5c3c6d20d4c6b130f"
+      },
+      {
+        "path": "WeaponData/CiacconaStaff/TextureUsage.json",
+        "sha": "39edbeb5579d9dd9fb4ce002ab84912e5ea6791c"
+      },
+      {
+        "path": "WeaponData/IunoDisc/Metadata.json",
+        "sha": "8bd31a6474eb8fa34249b30f32157cd73cb57925"
+      },
+      {
+        "path": "WeaponData/IunoDisc/TextureUsage.json",
+        "sha": "bb4724db55356ba2fe4da10a370b5ec982fc4f47"
+      },
+      {
+        "path": "WeaponData/LupaSpear/Metadata.json",
+        "sha": "2e4414ea9f6e0a0c651cfc28ce871ab0930783f5"
+      },
+      {
+        "path": "WeaponData/LupaSpear/TextureUsage.json",
+        "sha": "80d93615b4e130a64486d95284ede8814ffb4691"
+      },
+      {
+        "path": "WeaponData/PhoebeStaff/Metadata.json",
+        "sha": "a37c7c63c3791131eb43ab9aea7c5a6e91fbe23e"
+      },
+      {
+        "path": "WeaponData/PhoebeStaff/TextureUsage.json",
+        "sha": "ce40ce9285cbbdc98d34fb5e152f49872721fa43"
+      },
+      {
+        "path": "WeaponData/PhrolovaWand/Metadata.json",
+        "sha": "8a0a08cd10bba5bb6ba7b855c31c470b0eb8c24d"
+      },
+      {
+        "path": "WeaponData/PhrolovaWand/TextureUsage.json",
+        "sha": "0009c587b4c87eb2340de8e2b26388222a7328c3"
+      },
+      {
+        "path": "WeaponData/ZaniShield/Metadata.json",
+        "sha": "811a50b449ff03a2aea1ad3cf8045bd28e7f44ca"
+      },
+      {
+        "path": "WeaponData/ZaniShield/TextureUsage.json",
+        "sha": "ea8d5ee7fb4889488671b7cb2d220d49ba80f899"
+      }
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+[
+    {
+        "component_name": "",
+        "root_vs": "",
+        "draw_vb": "945cd6d3",
+        "position_vb": "945cd6d3",
+        "blend_vb": "",
+        "texcoord_vb": "",
+        "ib": "21176dc0",
+        "object_indexes": [
+            0
+        ],
+        "object_classifications": [
+            "Head"
+        ],
+        "texture_hashes": [
+            [
+                [
+                    "Diffuse",
+                    ".dds",
+                    "c60d870d"
+                ],
+                [
+                    "LightMap",
+                    ".dds",
+                    "3e026ea7"
+                ]
+            ]
+        ]
+    }
+]

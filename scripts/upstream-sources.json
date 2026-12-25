@@ -2,16 +2,16 @@
   "gimi": {
     "repository": "SilentNightSound/GI-Model-Importer-Assets",
     "commit": "2039d16",
-    "metadataPatterns": ["PlayerCharacterData/**/hash.json"]
+    "metadataPatterns": ["**/hash.json"]
   },
   "srmi": {
     "repository": "SilentNightSound/SR-Model-Importer-Assets",
     "commit": "eff6cdf",
-    "metadataPatterns": ["PlayerCharacterData/**/hash.json"]
+    "metadataPatterns": ["**/hash.json"]
   },
   "zzmi": {
     "repository": "leotorrez/ZZ-Model-Importer-assets",
-    "commit": "20d01be",
+    "commit": "e1673e8",
     "metadataPatterns": ["PlayerCharacterData/**/hash.json"]
   },
   "wwmi": {

@@ -831,7 +831,7 @@
         "region": "Criminal Investigation Special Response Team",
         "specialty": "Anomaly",
         "attack_type": "Slash",
-        "faction": "Criminal Investigation Special Response Team",
+        "faction": "Criminal Investigation Special Response Team (Jane Doe)",
         "thumbnail_provider": "fandom",
         "thumbnail_file": "Agent Jane Doe Icon.png",
         "thumbnail_url": "https://static.wikia.nocookie.net/zenless-zone-zero/images/e/e7/Agent_Jane_Doe_Icon.png/revision/latest/",
@@ -1284,6 +1284,35 @@
       "thumbnail_path": "assets/zzmi/characters/panyinhu.webp"
     },
     {
+      "name": "Phoenix Reffaella",
+      "hash_db": {},
+      "tags": [
+        "Phoenix Reffaella"
+      ],
+      "object_type": "Character",
+      "custom_skins": [],
+      "runtime_targets": [],
+      "metadata": {
+        "release_date": "2026-10-20",
+        "rarity": "S-Rank",
+        "element": "Fire",
+        "specialty": "Anomaly",
+        "attack_type": "Slash",
+        "faction": "Krampus Compliance Authority",
+        "thumbnail_provider": "fandom",
+        "thumbnail_file": "Agent Phoenix Reffaella Icon.png",
+        "thumbnail_url": "https://static.wikia.nocookie.net/zenless-zone-zero/images/c/c9/Agent_Phoenix_Reffaella_Icon.png/revision/latest/",
+        "thumbnail_source_page": "https://zenless-zone-zero.fandom.com/wiki/Agent/List",
+        "thumbnail_asset_path": "assets/zzmi/characters/phoenixreffaella.webp",
+        "thumbnail_asset_sha256": "28c461c5ba964d0ae5b3c791b07cc13b358727feece7e2e329fabf2748deb5e4",
+        "thumbnail_asset_content_type": "image/webp",
+        "thumbnail_asset_source_url": "https://static.wikia.nocookie.net/zenless-zone-zero/images/c/c9/Agent_Phoenix_Reffaella_Icon.png/revision/latest/",
+        "thumbnail_width": 283,
+        "thumbnail_height": 307
+      },
+      "thumbnail_path": "assets/zzmi/characters/phoenixreffaella.webp"
+    },
+    {
       "name": "Piper Wheel",
       "hash_db": {},
       "tags": [
@@ -1488,6 +1517,35 @@
       "thumbnail_path": "assets/zzmi/characters/remielledan.webp"
     },
     {
+      "name": "Robin",
+      "hash_db": {},
+      "tags": [
+        "Robin"
+      ],
+      "object_type": "Character",
+      "custom_skins": [],
+      "runtime_targets": [],
+      "metadata": {
+        "release_date": "2026-12-01",
+        "rarity": "S-Rank",
+        "element": "Ether",
+        "specialty": "Defense",
+        "attack_type": "Strike Pierce",
+        "faction": "Unknown Realm",
+        "thumbnail_provider": "fandom",
+        "thumbnail_file": "Agent Robin Icon.png",
+        "thumbnail_url": "https://static.wikia.nocookie.net/zenless-zone-zero/images/6/6f/Agent_Robin_Icon.png/revision/latest/",
+        "thumbnail_source_page": "https://zenless-zone-zero.fandom.com/wiki/Agent/List",
+        "thumbnail_asset_path": "assets/zzmi/characters/robin.webp",
+        "thumbnail_asset_sha256": "21fa703f406ff70f2befcfca64e3eacc8f638e4459e01dea0d8623ed36e0aab2",
+        "thumbnail_asset_content_type": "image/webp",
+        "thumbnail_asset_source_url": "https://static.wikia.nocookie.net/zenless-zone-zero/images/6/6f/Agent_Robin_Icon.png/revision/latest/",
+        "thumbnail_width": 283,
+        "thumbnail_height": 307
+      },
+      "thumbnail_path": "assets/zzmi/characters/robin.webp"
+    },
+    {
       "name": "Roxy Ifrita Pryce",
       "hash_db": {},
       "tags": [
@@ -1584,6 +1642,35 @@
       },
       "runtime_targets": [],
       "thumbnail_path": "assets/zzmi/characters/sethlowell.webp"
+    },
+    {
+      "name": "Severian Lowell",
+      "hash_db": {},
+      "tags": [
+        "Severian Lowell"
+      ],
+      "object_type": "Character",
+      "custom_skins": [],
+      "runtime_targets": [],
+      "metadata": {
+        "release_date": "2026-11-10",
+        "rarity": "S-Rank",
+        "element": "Wind",
+        "specialty": "Attack",
+        "attack_type": "—",
+        "faction": "Metropolitan Order Division",
+        "thumbnail_provider": "fandom",
+        "thumbnail_file": "Agent Severian Lowell Icon.png",
+        "thumbnail_url": "https://static.wikia.nocookie.net/zenless-zone-zero/images/b/b1/Agent_Severian_Lowell_Icon.png/revision/latest/",
+        "thumbnail_source_page": "https://zenless-zone-zero.fandom.com/wiki/Agent/List",
+        "thumbnail_asset_path": "assets/zzmi/characters/severianlowell.webp",
+        "thumbnail_asset_sha256": "543b5e1bf1b3cffdbf3e725ab7a3426756877ff5f4c67bf53442fecc9db28b53",
+        "thumbnail_asset_content_type": "image/webp",
+        "thumbnail_asset_source_url": "https://static.wikia.nocookie.net/zenless-zone-zero/images/b/b1/Agent_Severian_Lowell_Icon.png/revision/latest/",
+        "thumbnail_width": 283,
+        "thumbnail_height": 307
+      },
+      "thumbnail_path": "assets/zzmi/characters/severianlowell.webp"
     },
     {
       "name": "Sigrid de L'Azur",
@@ -1759,6 +1846,35 @@
         "thumbnail_height": 307
       },
       "thumbnail_path": "assets/zzmi/characters/starlightbillykid.webp"
+    },
+    {
+      "name": "Sunbringer",
+      "hash_db": {},
+      "tags": [
+        "Sunbringer"
+      ],
+      "object_type": "Character",
+      "custom_skins": [],
+      "runtime_targets": [],
+      "metadata": {
+        "release_date": "2026-12-01",
+        "rarity": "S-Rank",
+        "element": "Genesis Flare",
+        "specialty": "Armorer",
+        "attack_type": "Slash",
+        "faction": "Roscaelifer",
+        "thumbnail_provider": "fandom",
+        "thumbnail_file": "Agent Sunbringer Icon.png",
+        "thumbnail_url": "https://static.wikia.nocookie.net/zenless-zone-zero/images/5/5a/Agent_Sunbringer_Icon.png/revision/latest/",
+        "thumbnail_source_page": "https://zenless-zone-zero.fandom.com/wiki/Agent/List",
+        "thumbnail_asset_path": "assets/zzmi/characters/sunbringer.webp",
+        "thumbnail_asset_sha256": "53bb63b2ae172487997b384331cd3ca069de50aaead23b1881e0b0a77f179db0",
+        "thumbnail_asset_content_type": "image/webp",
+        "thumbnail_asset_source_url": "https://static.wikia.nocookie.net/zenless-zone-zero/images/5/5a/Agent_Sunbringer_Icon.png/revision/latest/",
+        "thumbnail_width": 283,
+        "thumbnail_height": 307
+      },
+      "thumbnail_path": "assets/zzmi/characters/sunbringer.webp"
     },
     {
       "name": "Sunna",
@@ -2932,6 +3048,36 @@
       "thumbnail_path": "assets/zzmi/weapons/bunnyband.webp"
     },
     {
+      "name": "Candlelit Scheme",
+      "hash_db": {},
+      "tags": [
+        "Candlelit Scheme"
+      ],
+      "object_type": "Weapon",
+      "custom_skins": [],
+      "runtime_targets": [],
+      "metadata": {
+        "equipment_kind": "W-Engine",
+        "rarity": "S-Rank",
+        "specialty": "Armorer",
+        "attribute": "—",
+        "base_stat": "Base DEF 24-356",
+        "advanced_stat": "DEF: 16%-40%",
+        "release_version": "3.3",
+        "thumbnail_provider": "fandom",
+        "thumbnail_file": "W-Engine Candlelit Scheme.png",
+        "thumbnail_url": "https://static.wikia.nocookie.net/zenless-zone-zero/images/d/da/W-Engine_Candlelit_Scheme.png/revision/latest/",
+        "thumbnail_source_page": "https://zenless-zone-zero.fandom.com/wiki/W-Engine/List",
+        "thumbnail_asset_path": "assets/zzmi/weapons/candlelitscheme.webp",
+        "thumbnail_asset_sha256": "b9b5c3c96d6554f9a44c700af95f1360dbb28fe6b04915581f8ecffd78526349",
+        "thumbnail_asset_content_type": "image/webp",
+        "thumbnail_asset_source_url": "https://static.wikia.nocookie.net/zenless-zone-zero/images/d/da/W-Engine_Candlelit_Scheme.png/revision/latest/",
+        "thumbnail_width": 400,
+        "thumbnail_height": 400
+      },
+      "thumbnail_path": "assets/zzmi/weapons/candlelitscheme.webp"
+    },
+    {
       "name": "Cannon Rotor",
       "hash_db": {},
       "tags": [
@@ -3237,6 +3383,37 @@
         "thumbnail_height": 400
       },
       "thumbnail_path": "assets/zzmi/weapons/demarabatterymarkii.webp"
+    },
+    {
+      "name": "Dragonfire Mirage",
+      "hash_db": {},
+      "tags": [
+        "Dragonfire Mirage"
+      ],
+      "object_type": "Weapon",
+      "custom_skins": [],
+      "runtime_targets": [],
+      "metadata": {
+        "equipment_kind": "W-Engine",
+        "rarity": "S-Rank",
+        "specialty": "Armorer",
+        "attribute": "—",
+        "exclusive": "Sunbringer, Sunbringer",
+        "base_stat": "Base DEF 30-446",
+        "advanced_stat": "DEF: 19.2%-48%",
+        "release_version": "3.4",
+        "thumbnail_provider": "fandom",
+        "thumbnail_file": "W-Engine Dragonfire Mirage.png",
+        "thumbnail_url": "https://static.wikia.nocookie.net/zenless-zone-zero/images/1/1a/W-Engine_Dragonfire_Mirage.png/revision/latest/",
+        "thumbnail_source_page": "https://zenless-zone-zero.fandom.com/wiki/W-Engine/List",
+        "thumbnail_asset_path": "assets/zzmi/weapons/dragonfiremirage.webp",
+        "thumbnail_asset_sha256": "2c83f504bcd611d2076ceade9142e1562ea4698034c147ededc004114340e117",
+        "thumbnail_asset_content_type": "image/webp",
+        "thumbnail_asset_source_url": "https://static.wikia.nocookie.net/zenless-zone-zero/images/1/1a/W-Engine_Dragonfire_Mirage.png/revision/latest/",
+        "thumbnail_width": 400,
+        "thumbnail_height": 400
+      },
+      "thumbnail_path": "assets/zzmi/weapons/dragonfiremirage.webp"
     },
     {
       "name": "Dreamlit Hearth",
@@ -3733,6 +3910,68 @@
       "thumbnail_path": "assets/zzmi/weapons/icejadeteapot.webp"
     },
     {
+      "name": "Incarcerating Grip",
+      "hash_db": {},
+      "tags": [
+        "Incarcerating Grip"
+      ],
+      "object_type": "Weapon",
+      "custom_skins": [],
+      "runtime_targets": [],
+      "metadata": {
+        "equipment_kind": "W-Engine",
+        "rarity": "S-Rank",
+        "specialty": "Attack",
+        "attribute": "—",
+        "exclusive": "Severian Lowell, Severian Lowell",
+        "base_stat": "Base ATK 48-713",
+        "advanced_stat": "CRIT Rate: 9.6%-24%",
+        "release_version": "3.3",
+        "thumbnail_provider": "fandom",
+        "thumbnail_file": "W-Engine Incarcerating Grip.png",
+        "thumbnail_url": "https://static.wikia.nocookie.net/zenless-zone-zero/images/e/e5/W-Engine_Incarcerating_Grip.png/revision/latest/",
+        "thumbnail_source_page": "https://zenless-zone-zero.fandom.com/wiki/W-Engine/List",
+        "thumbnail_asset_path": "assets/zzmi/weapons/incarceratinggrip.webp",
+        "thumbnail_asset_sha256": "c9f67f9c12971a83d1f2fad82998f82db2c9b498e05c0a0d71ba5f05d8b31fd6",
+        "thumbnail_asset_content_type": "image/webp",
+        "thumbnail_asset_source_url": "https://static.wikia.nocookie.net/zenless-zone-zero/images/e/e5/W-Engine_Incarcerating_Grip.png/revision/latest/",
+        "thumbnail_width": 400,
+        "thumbnail_height": 400
+      },
+      "thumbnail_path": "assets/zzmi/weapons/incarceratinggrip.webp"
+    },
+    {
+      "name": "Iridescent Starsong",
+      "hash_db": {},
+      "tags": [
+        "Iridescent Starsong"
+      ],
+      "object_type": "Weapon",
+      "custom_skins": [],
+      "runtime_targets": [],
+      "metadata": {
+        "equipment_kind": "W-Engine",
+        "rarity": "S-Rank",
+        "specialty": "Defense",
+        "attribute": "—",
+        "exclusive": "Robin, Robin",
+        "base_stat": "Base ATK 48-713",
+        "advanced_stat": "HP: 12%-30%",
+        "release_version": "3.4",
+        "thumbnail_provider": "fandom",
+        "thumbnail_file": "W-Engine Iridescent Starsong.png",
+        "thumbnail_url": "https://static.wikia.nocookie.net/zenless-zone-zero/images/9/99/W-Engine_Iridescent_Starsong.png/revision/latest/",
+        "thumbnail_source_page": "https://zenless-zone-zero.fandom.com/wiki/W-Engine/List",
+        "thumbnail_asset_path": "assets/zzmi/weapons/iridescentstarsong.webp",
+        "thumbnail_asset_sha256": "e668bf15c98fb6212dff68c46f5b85f2f455b3cb86aceb4fada1f321a11fb04c",
+        "thumbnail_asset_content_type": "image/webp",
+        "thumbnail_asset_source_url": "https://static.wikia.nocookie.net/zenless-zone-zero/images/9/99/W-Engine_Iridescent_Starsong.png/revision/latest/",
+        "thumbnail_width": 400,
+        "thumbnail_height": 400
+      },
+      "thumbnail_path": "assets/zzmi/weapons/iridescentstarsong.webp"
+    },
+    {
       "name": "Joyau Dore",
       "hash_db": {},
       "tags": [
@@ -3809,7 +4048,7 @@
         "specialty": "Attack",
         "attribute": "—",
         "exclusive": "Sigrid de L'Azur, Sigrid de L'Azur",
-        "base_stat": "Base ATK 48-713",
+        "base_stat": "ATK 48-713",
         "advanced_stat": "CRIT DMG: 19.2%-48%",
         "release_version": "3.1",
         "thumbnail_provider": "fandom",
@@ -4072,6 +4311,37 @@
       "thumbnail_path": "assets/zzmi/weapons/peacekeeperspecialized.webp"
     },
     {
+      "name": "Plume of Rebirth",
+      "hash_db": {},
+      "tags": [
+        "Plume of Rebirth"
+      ],
+      "object_type": "Weapon",
+      "custom_skins": [],
+      "runtime_targets": [],
+      "metadata": {
+        "equipment_kind": "W-Engine",
+        "rarity": "S-Rank",
+        "specialty": "Anomaly",
+        "attribute": "—",
+        "exclusive": "Phoenix Reffaella, Phoenix Reffaella",
+        "base_stat": "Base ATK 48-713",
+        "advanced_stat": "Anomaly Mastery: 12%-30%",
+        "release_version": "3.3",
+        "thumbnail_provider": "fandom",
+        "thumbnail_file": "W-Engine Plume of Rebirth.png",
+        "thumbnail_url": "https://static.wikia.nocookie.net/zenless-zone-zero/images/b/be/W-Engine_Plume_of_Rebirth.png/revision/latest/",
+        "thumbnail_source_page": "https://zenless-zone-zero.fandom.com/wiki/W-Engine/List",
+        "thumbnail_asset_path": "assets/zzmi/weapons/plumeofrebirth.webp",
+        "thumbnail_asset_sha256": "1cce8f2e685780f09da4f6ca1e536e40d5699303f1597c8cb0a3b9935d8b51d2",
+        "thumbnail_asset_content_type": "image/webp",
+        "thumbnail_asset_source_url": "https://static.wikia.nocookie.net/zenless-zone-zero/images/b/be/W-Engine_Plume_of_Rebirth.png/revision/latest/",
+        "thumbnail_width": 400,
+        "thumbnail_height": 400
+      },
+      "thumbnail_path": "assets/zzmi/weapons/plumeofrebirth.webp"
+    },
+    {
       "name": "Practiced Perfection",
       "hash_db": {},
       "tags": [
@@ -4282,6 +4552,37 @@
         "thumbnail_height": 400
       },
       "thumbnail_path": "assets/zzmi/weapons/reelprojector.webp"
+    },
+    {
+      "name": "Requiem Araneae",
+      "hash_db": {},
+      "tags": [
+        "Requiem Araneae"
+      ],
+      "object_type": "Weapon",
+      "custom_skins": [],
+      "runtime_targets": [],
+      "metadata": {
+        "equipment_kind": "W-Engine",
+        "rarity": "S-Rank",
+        "specialty": "Anomaly",
+        "attribute": "—",
+        "exclusive": "Kafka, Kafka",
+        "base_stat": "Base ATK 48-713",
+        "advanced_stat": "Energy Regen: 24%-60%",
+        "release_version": "3.4",
+        "thumbnail_provider": "fandom",
+        "thumbnail_file": "W-Engine Requiem Araneae.png",
+        "thumbnail_url": "https://static.wikia.nocookie.net/zenless-zone-zero/images/f/f3/W-Engine_Requiem_Araneae.png/revision/latest/",
+        "thumbnail_source_page": "https://zenless-zone-zero.fandom.com/wiki/W-Engine/List",
+        "thumbnail_asset_path": "assets/zzmi/weapons/requiemaraneae.webp",
+        "thumbnail_asset_sha256": "1c38a384ae434b4c02ed86c2f5cac8051a1f5a58cd7c796be69015a5010cad53",
+        "thumbnail_asset_content_type": "image/webp",
+        "thumbnail_asset_source_url": "https://static.wikia.nocookie.net/zenless-zone-zero/images/f/f3/W-Engine_Requiem_Araneae.png/revision/latest/",
+        "thumbnail_width": 400,
+        "thumbnail_height": 400
+      },
+      "thumbnail_path": "assets/zzmi/weapons/requiemaraneae.webp"
     },
     {
       "name": "Riot Suppressor Mark VI",

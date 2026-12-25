@@ -10,19 +10,19 @@
     },
     "gimi": {
       "path": "catalog/gimi.json",
-      "sha256": "746df158bcb47306b9ec51d725d48e85a2cfa3b9e3e9387588144e5a873cb8a2"
+      "sha256": "6f329cf1d47ab4ab3e03ec95941b2003698a52519dfdd313df62b7ab1b42dbcc"
     },
     "srmi": {
       "path": "catalog/srmi.json",
-      "sha256": "d5e630b34ba02c0aa93267cb70d1bf72bf0e206c1e1c24c5526fa681b4d90bf0"
+      "sha256": "e8dec1236d3e0b55eb101bac870b7d304b8b566919a15e043ef99a97d3987f2e"
     },
     "wwmi": {
       "path": "catalog/wwmi.json",
-      "sha256": "9feba831c003185f8963c2c77387e96983a3d690345c78d8aba94ba62deef075"
+      "sha256": "e5d864e1622b74a79d3bc78c4a49a604d0cd4e35049f2c83bb8e96f02219c12e"
     },
     "zzmi": {
       "path": "catalog/zzmi.json",
-      "sha256": "e0daea32d9f42ae1a9404f74a3cbb23a5486d871c5431f9ed24fd83bcf463716"
+      "sha256": "8ba01c99ed90840c15cbad06f857943d14a1b4359a67e5ced20dee34c5c15d27"
     }
   }
 }
